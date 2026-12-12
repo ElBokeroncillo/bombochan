@@ -1,19 +1,17 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CAMBIAR en cada página: title y description únicos, con la keyword principal de la pestaña 03 -->
-    <title>Keyword principal | BomboChan</title>
-    <meta name="description" content="Descripción única de esta página (120-155 caracteres) que incluya su keyword principal." />
-    <link rel="stylesheet" href="/src/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animes tendencia: qué anime está de moda | BomboChan</title>
+    <meta name="description" content="Descubre los animes tendencia del momento: qué series están de moda, por qué se comentan tanto y cómo seguir el anime de moda por género en BomboChan.">
+    <link rel="stylesheet" href="/src/style.css">
     <script type="module" src="/src/main.js"></script>
   </head>
 
   <body>
     <a href="#contenido" class="saltar">Saltar al contenido</a>
 
-    <!-- ===================== 1. CABECERA CON MENÚ (igual en todas las páginas) ===================== -->
     <header class="cabecera">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <a href="/" class="logo">BomboChan</a>
@@ -24,9 +22,8 @@
 
         <nav aria-label="Principal" class="w-full md:w-auto">
           <ul id="menu-principal" class="hidden md:flex md:gap-2">
-            <!-- En cada página, añade aria-current="page" SOLO al enlace de su sección -->
             <li><a href="/anime/" class="enlace-menu">Anime</a></li>
-            <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
+            <li><a href="/noticias/" class="enlace-menu" aria-current="true">Noticias</a></li>
             <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
           </ul>
         </nav>
@@ -34,26 +31,113 @@
     </header>
 
     <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
-      <!-- ===================== 2. MIGAS DE PAN (todas las páginas MENOS la home) ===================== -->
-      <!-- Ejemplo para /anime/accion/ (nivel 2). Para una página de nivel 1 (p. ej. /anime/) quita el <li> del medio. -->
       <nav aria-label="Migas de pan" class="migas mb-6">
         <ol>
           <li><a href="/">Inicio</a></li>
-          <li><a href="/anime/">Anime</a></li>
-          <li aria-current="page">Acción</li>
+          <li><a href="/noticias/">Noticias</a></li>
+          <li aria-current="page">Tendencias</li>
         </ol>
       </nav>
 
-      <!-- Un único <h1> por página, relacionado con su keyword principal -->
-      <h1>Título de la página</h1>
+      <section class="vineta bg-cielo">
+        <h1>Animes tendencia: las series de las que más se habla</h1>
+        <p class="mt-4 max-w-prose text-lg">
+          ¿Qué anime está de moda? Aquí te contamos cuáles son los animes tendencia, por qué se comentan tanto y
+          cómo seguirles la pista para elegir tu próxima serie.
+        </p>
+      </section>
 
-      <section class="mt-6">
-        <h2>Primer apartado</h2>
-        <p>Contenido de la página.</p>
+      <section class="mt-12">
+        <h2>Animes en tendencia ahora mismo</h2>
+        <p class="mt-2 max-w-prose">
+          [PENDIENTE: ranking de animes en tendencia, con el criterio usado, la fuente de los datos y la fecha de
+          actualización. Solo datos verificables.]
+        </p>
+        <!--
+          Plantilla para el ranking (el orden importa, por eso es una lista ordenada):
+          <ol class="mt-6 list-decimal space-y-4 pl-5">
+            <li>
+              <h3>Título del anime</h3>
+              <p class="mt-1">Por qué está en tendencia. Fuente y fecha.</p>
+            </li>
+          </ol>
+        -->
+      </section>
+
+      <section class="mt-12">
+        <h2>Tendencia animes: qué hace que una serie esté de moda</h2>
+        <p class="mt-2 max-w-prose">
+          La tendencia de animes cambia con rapidez. Estas son las situaciones más habituales en las que una serie
+          pasa a ser el anime de moda.
+        </p>
+        <ul class="mt-6 grid gap-5 md:grid-cols-3">
+          <li class="vineta">
+            <h3>Un estreno o una nueva temporada</h3>
+            <p class="mt-2">Cuando llegan episodios nuevos, la conversación sobre la serie se reactiva.</p>
+          </li>
+          <li class="vineta">
+            <h3>Las recomendaciones en redes</h3>
+            <p class="mt-2">Los comentarios, vídeos y recomendaciones de otros aficionados hacen que se conozca más.</p>
+          </li>
+          <li class="vineta">
+            <h3>Su llegada a una plataforma</h3>
+            <p class="mt-2">Estar disponible en un servicio de streaming acerca la serie a más espectadores.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="mt-12">
+        <h2>Anime de moda por género</h2>
+        <p class="mt-2 max-w-prose">
+          Cada género tiene sus propias series populares. Entra en el tuyo o recorre
+          <a href="/anime/" class="enlace">todo el anime por géneros</a> para encontrar algo que te guste.
+        </p>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="vineta">
+            <h3><a href="/anime/accion/" class="enlace">Anime de acción</a></h3>
+            <p class="mt-2">Revisa la selección de acción y elige tu próxima serie.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/fantasia/" class="enlace">Anime de fantasía</a></h3>
+            <p class="mt-2">Mundos mágicos y criaturas: mira qué títulos tenemos.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/romance/" class="enlace">Anime de romance</a></h3>
+            <p class="mt-2">Historias de amor para ver y comentar.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/misterio/" class="enlace">Anime de misterio</a></h3>
+            <p class="mt-2">Enigmas y giros inesperados en nuestra selección.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/comedia/" class="enlace">Anime de comedia</a></h3>
+            <p class="mt-2">Series para reír, por si buscas algo ligero.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/deportes/" class="enlace">Anime de deportes</a></h3>
+            <p class="mt-2">Retos y partidos: consulta los títulos deportivos.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="mt-12">
+        <h2>Más noticias de anime</h2>
+        <p class="mt-2 max-w-prose">
+          Si quieres seguir al día lo que pasa en el anime, mira también estas secciones.
+        </p>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2">
+          <li class="vineta">
+            <h3><a href="/noticias/" class="enlace">Estrenos y novedades de anime</a></h3>
+            <p class="mt-2">Nuestra selección de animes y las noticias del anime en un mismo sitio.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/noticias/daily-update/" class="enlace">Daily update de anime</a></h3>
+            <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+          </li>
+        </ul>
       </section>
     </main>
 
-    <!-- ===================== 3. PIE CON PÁGINAS LEGALES (igual en todas las páginas) ===================== -->
     <footer class="pie">
       <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
         <div>
