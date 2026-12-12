@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anime: dónde verlo, noticias y tienda | BomboChan</title>
     <meta name="description" content="Todo sobre anime en español: elige género, descubre dónde verlo, sigue las noticias y estrenos del mundillo y compra figuras, pósters y ropa en BomboChan.">
+    <link rel="preload" as="image" href="/img/fondo-home-barco-pirata.webp" type="image/webp">
     <link rel="stylesheet" href="/src/style.css">
     <script type="module" src="/src/main.js"></script>
   </head>
@@ -33,28 +34,16 @@
     <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
       <!-- La home no lleva migas de pan: es el nivel 0 -->
 
-      <section class="grid items-center gap-8 py-4 md:grid-cols-2">
-        <div>
-          <h1>Anime en español: géneros, noticias y tienda</h1>
-          <p class="mt-4 max-w-prose text-lg">
-            BomboChan es una web para quien quiere ver anime y saber más sobre él. Aquí puedes elegir qué ver
-            por género, seguir las noticias del mundillo y encontrar merchandising de tus series favoritas.
-          </p>
-          <p class="mt-6 flex flex-wrap gap-3">
-            <a href="/anime/" class="boton">Explorar anime por géneros</a>
-            <a href="/noticias/" class="boton bg-cielo">Leer las noticias de anime</a>
-          </p>
-        </div>
-
-        <!-- [PENDIENTE] Imagen principal: guárdala como public/img/bombochan-portada-anime.webp (1200 × 800 px) -->
-        <img
-          src="/img/bombochan-portada-anime.webp"
-          alt="Collage de ilustraciones de anime de distintos géneros en la portada de BomboChan"
-          width="1200"
-          height="800"
-          class="h-auto w-full rounded-xl border-2 border-tinta shadow-panel"
-          fetchpriority="high"
-       >
+      <section class="hero">
+        <h1 class="max-w-3xl">Anime en español: géneros, noticias y tienda</h1>
+        <p class="mt-4 max-w-prose text-lg">
+          BomboChan es una web para quien quiere ver anime y saber más sobre él. Aquí puedes elegir qué ver
+          por género, seguir las noticias del mundillo y encontrar merchandising de tus series favoritas.
+        </p>
+        <p class="mt-6 flex flex-wrap gap-3">
+          <a href="/anime/" class="boton">Explorar anime por géneros</a>
+          <a href="/noticias/" class="boton bg-cielo">Leer las noticias de anime</a>
+        </p>
       </section>
 
       <section class="mt-12">

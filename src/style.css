@@ -97,6 +97,24 @@
            no-underline shadow-panel hover:bg-sol;
   }
 
+  /* Portada de la home: imagen de fondo decorativa con una capa oscura para que el texto se lea */
+  .hero {
+    @apply rounded-xl border-2 border-tinta px-6 py-16 text-white shadow-panel md:px-12 md:py-28;
+    background-color: var(--color-tinta);
+    background-image:
+      linear-gradient(rgb(27 21 68 / 0.75), rgb(27 21 68 / 0.75)),
+      url("/img/fondo-home-barco-pirata.webp");
+    background-size: cover;
+    background-position: center right;
+  }
+  @media (min-width: 48rem) {
+    .hero {
+      background-image:
+        linear-gradient(90deg, rgb(27 21 68 / 0.9), rgb(27 21 68 / 0.6) 55%, rgb(27 21 68 / 0.1)),
+        url("/img/fondo-home-barco-pirata.webp");
+    }
+  }
+
   /* Viñeta: caja con borde y sombra dura para contenido destacado */
   .vineta {
     @apply rounded-xl border-2 border-tinta bg-white p-5 shadow-panel;
