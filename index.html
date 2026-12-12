@@ -1,19 +1,17 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CAMBIAR en cada página: title y description únicos, con la keyword principal de la pestaña 03 -->
-    <title>Keyword principal | BomboChan</title>
-    <meta name="description" content="Descripción única de esta página (120-155 caracteres) que incluya su keyword principal." />
-    <link rel="stylesheet" href="/src/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime: dónde verlo, noticias y tienda | BomboChan</title>
+    <meta name="description" content="Todo sobre anime en español: elige género, descubre dónde verlo, sigue las noticias y estrenos del mundillo y compra figuras, pósters y ropa en BomboChan.">
+    <link rel="stylesheet" href="/src/style.css">
     <script type="module" src="/src/main.js"></script>
   </head>
 
   <body>
     <a href="#contenido" class="saltar">Saltar al contenido</a>
 
-    <!-- ===================== 1. CABECERA CON MENÚ (igual en todas las páginas) ===================== -->
     <header class="cabecera">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <a href="/" class="logo">BomboChan</a>
@@ -24,7 +22,6 @@
 
         <nav aria-label="Principal" class="w-full md:w-auto">
           <ul id="menu-principal" class="hidden md:flex md:gap-2">
-            <!-- En cada página, añade aria-current="page" SOLO al enlace de su sección -->
             <li><a href="/anime/" class="enlace-menu">Anime</a></li>
             <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
             <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
@@ -34,26 +31,115 @@
     </header>
 
     <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
-      <!-- ===================== 2. MIGAS DE PAN (todas las páginas MENOS la home) ===================== -->
-      <!-- Ejemplo para /anime/accion/ (nivel 2). Para una página de nivel 1 (p. ej. /anime/) quita el <li> del medio. -->
-      <nav aria-label="Migas de pan" class="migas mb-6">
-        <ol>
-          <li><a href="/">Inicio</a></li>
-          <li><a href="/anime/">Anime</a></li>
-          <li aria-current="page">Acción</li>
-        </ol>
-      </nav>
+      <!-- La home no lleva migas de pan: es el nivel 0 -->
 
-      <!-- Un único <h1> por página, relacionado con su keyword principal -->
-      <h1>Título de la página</h1>
+      <section class="grid items-center gap-8 py-4 md:grid-cols-2">
+        <div>
+          <h1>Anime en español: géneros, noticias y tienda</h1>
+          <p class="mt-4 max-w-prose text-lg">
+            BomboChan es una web para quien quiere ver anime y saber más sobre él. Aquí puedes elegir qué ver
+            por género, seguir las noticias del mundillo y encontrar merchandising de tus series favoritas.
+          </p>
+          <p class="mt-6 flex flex-wrap gap-3">
+            <a href="/anime/" class="boton">Explorar anime por géneros</a>
+            <a href="/noticias/" class="boton bg-cielo">Leer las noticias de anime</a>
+          </p>
+        </div>
 
-      <section class="mt-6">
-        <h2>Primer apartado</h2>
-        <p>Contenido de la página.</p>
+        <!-- [PENDIENTE] Imagen principal: guárdala como public/img/bombochan-portada-anime.webp (1200 × 800 px) -->
+        <img
+          src="/img/bombochan-portada-anime.webp"
+          alt="Collage de ilustraciones de anime de distintos géneros en la portada de BomboChan"
+          width="1200"
+          height="800"
+          class="h-auto w-full rounded-xl border-2 border-tinta shadow-panel"
+          fetchpriority="high"
+       >
+      </section>
+
+      <section class="mt-12">
+        <h2>Elige un género de anime</h2>
+        <p class="mt-2 max-w-prose">
+          Si no sabes qué ver, empieza por el género que más te apetezca. Cada página reúne una selección de
+          títulos con su sinopsis y dónde verlos.
+        </p>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="vineta">
+            <h3><a href="/anime/accion/" class="enlace">Anime de acción</a></h3>
+            <p class="mt-2">Combates, aventuras y protagonistas que no se rinden.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/fantasia/" class="enlace">Anime de fantasía</a></h3>
+            <p class="mt-2">Mundos mágicos, criaturas y viajes fuera de lo común.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/romance/" class="enlace">Anime de romance</a></h3>
+            <p class="mt-2">Historias de amor, de las más tiernas a las más dramáticas.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/misterio/" class="enlace">Anime de misterio</a></h3>
+            <p class="mt-2">Casos por resolver, secretos y giros inesperados.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/comedia/" class="enlace">Anime de comedia</a></h3>
+            <p class="mt-2">Series pensadas para reír y desconectar.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/anime/deportes/" class="enlace">Anime de deportes</a></h3>
+            <p class="mt-2">Equipos, entrenamientos y partidos que se viven al límite.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="mt-12">
+        <h2>Dónde ver anime</h2>
+        <p class="mt-2 max-w-prose">
+          Saber dónde ver anime es lo primero que se busca al descubrir una serie. En la sección
+          <a href="/anime/" class="enlace">anime</a> reunimos los títulos por género y te indicamos las plataformas
+          donde puedes verlos. [PENDIENTE: confirmar plataformas y disponibilidad en España antes de publicar.]
+        </p>
+      </section>
+
+      <section class="mt-12">
+        <h2>Noticias de anime</h2>
+        <p class="mt-2 max-w-prose">
+          Mantente al día de lo que se comenta en el mundo del anime.
+        </p>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2">
+          <li class="vineta">
+            <h3><a href="/noticias/tendencias/" class="enlace">Animes en tendencia</a></h3>
+            <p class="mt-2">Las series de las que más se habla ahora mismo.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/noticias/daily-update/" class="enlace">Daily update de anime</a></h3>
+            <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="mt-12">
+        <h2>Tienda de anime</h2>
+        <p class="mt-2 max-w-prose">
+          ¿Quieres llevarte tu serie favorita a casa? En la <a href="/tienda/" class="enlace">tienda de anime</a>
+          encontrarás merchandising organizado por categorías.
+        </p>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-3">
+          <li class="vineta">
+            <h3><a href="/tienda/figuras/" class="enlace">Figuras de anime</a></h3>
+            <p class="mt-2">Para coleccionar o decorar tu estantería.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/tienda/posters/" class="enlace">Pósters de anime</a></h3>
+            <p class="mt-2">Ilustraciones para darle vida a tus paredes.</p>
+          </li>
+          <li class="vineta">
+            <h3><a href="/tienda/ropa/" class="enlace">Ropa de anime</a></h3>
+            <p class="mt-2">Prendas inspiradas en tus series favoritas.</p>
+          </li>
+        </ul>
       </section>
     </main>
 
-    <!-- ===================== 3. PIE CON PÁGINAS LEGALES (igual en todas las páginas) ===================== -->
     <footer class="pie">
       <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
         <div>

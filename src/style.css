@@ -86,6 +86,17 @@
     @apply mb-2 font-titulos text-lg text-sol;
   }
 
+  /* Enlace dentro de un texto */
+  .enlace {
+    @apply font-bold underline decoration-2 underline-offset-2 hover:bg-bombo;
+  }
+
+  /* Botón de llamada a la acción (es un enlace con aspecto de botón) */
+  .boton {
+    @apply inline-block rounded-lg border-2 border-tinta bg-bombo px-5 py-3 font-bold text-tinta
+           no-underline shadow-panel hover:bg-sol;
+  }
+
   /* Viñeta: caja con borde y sombra dura para contenido destacado */
   .vineta {
     @apply rounded-xl border-2 border-tinta bg-white p-5 shadow-panel;
