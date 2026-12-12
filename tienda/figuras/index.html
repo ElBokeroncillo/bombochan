@@ -3,81 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CAMBIAR en cada página: title y description únicos, con la keyword principal de la pestaña 03 -->
-    <title>Keyword principal | BomboChan</title>
-    <meta name="description" content="Descripción única de esta página (120-155 caracteres) que incluya su keyword principal." />
+    <title>Figuras de anime | BomboChan</title>
+    <meta name="description" content="Descubre merchandising real de figuras de anime en BomboChan. Explora productos y visita tiendas online para consultar precio y disponibilidad." />
     <link rel="stylesheet" href="/src/style.css" />
     <script type="module" src="/src/main.js"></script>
   </head>
-
   <body>
     <a href="#contenido" class="saltar">Saltar al contenido</a>
-
-    <!-- ===================== 1. CABECERA CON MENÚ (igual en todas las páginas) ===================== -->
     <header class="cabecera">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <a href="/" class="logo">BomboChan</a>
-
-        <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
-          Menú
-        </button>
-
+        <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">Menú</button>
         <nav aria-label="Principal" class="w-full md:w-auto">
           <ul id="menu-principal" class="hidden md:flex md:gap-2">
-            <!-- En cada página, añade aria-current="page" SOLO al enlace de su sección -->
             <li><a href="/anime/" class="enlace-menu">Anime</a></li>
             <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
-            <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
+            <li><a href="/tienda/" class="enlace-menu" aria-current="page">Tienda</a></li>
           </ul>
         </nav>
       </div>
     </header>
-
     <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
-      <!-- ===================== 2. MIGAS DE PAN (todas las páginas MENOS la home) ===================== -->
-      <!-- Ejemplo para /anime/accion/ (nivel 2). Para una página de nivel 1 (p. ej. /anime/) quita el <li> del medio. -->
-      <nav aria-label="Migas de pan" class="migas mb-6">
-        <ol>
-          <li><a href="/">Inicio</a></li>
-          <li><a href="/anime/">Anime</a></li>
-          <li aria-current="page">Acción</li>
-        </ol>
-      </nav>
-
-      <!-- Un único <h1> por página, relacionado con su keyword principal -->
-      <h1>Título de la página</h1>
-
-      <section class="mt-6">
-        <h2>Primer apartado</h2>
-        <p>Contenido de la página.</p>
-      </section>
+      <nav aria-label="Migas de pan" class="migas mb-6"><ol><li><a href="/">Inicio</a></li><li><a href="/tienda/">Tienda</a></li><li aria-current="page">Figuras de anime</li></ol></nav>
+      <section class="categoria-hero"><p class="tienda-kicker">TIENDA / FIGURAS</p><h1>Colecciona tus personajes favoritos</h1><p class="categoria-intro">Descubre figuras de anime de tus sagas favoritas y consulta modelos disponibles en tiendas especializadas.</p><div class="categoria-hero-icon" aria-hidden="true">🧸</div></section>
+      <section class="mt-10"><div class="seccion-cabecera"><div><p class="tienda-kicker">SELECCIÓN DE MERCHANDISING</p><h2>Figuras de anime</h2></div><p>Fotografías de coleccionables reales. Los enlaces te llevan a tiendas externas donde puedes consultar modelos, precios y stock.</p></div><ul class="productos-grid"><li class="producto vineta producto-real">
+      <a class="producto-foto" href="https://frikiroom.es/tienda/figuras" target="_blank" rel="noopener noreferrer" aria-label="Comprar figuras: Colección S.H.Figuarts"><img src="https://tamashiiweb.com/images/info/65727259a46c0.jpg" alt="Figuras oficiales de personajes de varias series de anime de la línea S.H.Figuarts" width="640" height="640" loading="lazy" decoding="async"><span>FIGURAS</span></a>
+      <div class="producto-info"><p class="producto-etiqueta">FIGURAS</p><h3>Colección S.H.Figuarts</h3><p class="mt-2">Figuras articuladas de varias franquicias populares, entre ellas Naruto, One Piece y Dragon Ball.</p><div class="producto-pie"><a class="boton boton-compra" href="https://frikiroom.es/tienda/figuras" target="_blank" rel="noopener noreferrer">Ver en tienda <span aria-hidden="true">↗</span></a></div></div>
+    </li><li class="producto vineta producto-real">
+      <a class="producto-foto" href="https://frikiroom.es/tienda/figuras" target="_blank" rel="noopener noreferrer" aria-label="Ver figuras: Figuras de colección"><img src="https://down-tw.img.susercontent.com/file/5f24236446cc3f7d643207015942b2de" alt="Figuras coleccionables de Dragon Ball, Jujutsu Kaisen y One Piece en sus cajas" width="640" height="640" loading="lazy" decoding="async"><span>COLECCIONABLES</span></a>
+      <div class="producto-info"><p class="producto-etiqueta">COLECCIONABLES</p><h3>Figuras de colección</h3><p class="mt-2">Una muestra de figuras de distintas sagas; consulta modelos y disponibilidad en el catálogo.</p><div class="producto-pie"><a class="boton boton-compra" href="https://frikiroom.es/tienda/figuras" target="_blank" rel="noopener noreferrer">Ver en tienda <span aria-hidden="true">↗</span></a></div></div>
+    </li></ul>
+      <p class="nota-catalogo">Las fotografías muestran merchandising real publicado por sus respectivas fuentes. Los enlaces llevan a tiendas externas: el precio, las tallas, el stock y las condiciones de envío se confirman en la web del vendedor. BomboChan no procesa pagos ni pedidos.</p>
+      <div class="tienda-info mt-8"><div><p class="tienda-kicker">COMPRA EXTERNA</p><h2>Explora todo el catálogo</h2><p class="mt-3">Consulta los productos disponibles y sus condiciones directamente en FrikiRoom.</p></div><a class="boton boton-secundario" href="https://frikiroom.es/tienda/figuras" target="_blank" rel="noopener noreferrer">Visitar tienda ↗</a></div></section>
+      <nav class="volver-categorias" aria-label="Más categorías"><a href="/tienda/">← Volver a la tienda</a><span>También te puede interesar:</span><a href="/tienda/figuras/">Figuras</a><a href="/tienda/posters/">Pósters</a><a href="/tienda/ropa/">Ropa</a></nav>
     </main>
-
-    <!-- ===================== 3. PIE CON PÁGINAS LEGALES (igual en todas las páginas) ===================== -->
     <footer class="pie">
       <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
-        <div>
-          <p class="pie-titulo">BomboChan</p>
-          <p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p>
-        </div>
-
-        <nav aria-label="Secciones del sitio">
-          <p class="pie-titulo">Secciones</p>
-          <ul class="space-y-1">
-            <li><a href="/anime/">Anime</a></li>
-            <li><a href="/noticias/">Noticias</a></li>
-            <li><a href="/tienda/">Tienda</a></li>
-          </ul>
-        </nav>
-
-        <nav aria-label="Información legal">
-          <p class="pie-titulo">Legal</p>
-          <ul class="space-y-1">
-            <li><a href="/aviso-legal/">Aviso legal</a></li>
-            <li><a href="/politica-de-privacidad/">Política de privacidad</a></li>
-            <li><a href="/politica-de-cookies/">Política de cookies</a></li>
-          </ul>
-        </nav>
+        <div><p class="pie-titulo">BomboChan</p><p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p></div>
+        <nav aria-label="Secciones del sitio"><p class="pie-titulo">Secciones</p><ul class="space-y-1"><li><a href="/anime/">Anime</a></li><li><a href="/noticias/">Noticias</a></li><li><a href="/tienda/">Tienda</a></li></ul></nav>
+        <nav aria-label="Información legal"><p class="pie-titulo">Legal</p><ul class="space-y-1"><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li></ul></nav>
       </div>
       <p class="border-t border-papel/20 px-4 py-4 text-center text-sm">© 2026 BomboChan. Todos los derechos reservados.</p>
     </footer>

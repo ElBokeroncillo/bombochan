@@ -53,8 +53,7 @@
     @apply block rounded-lg border-2 border-transparent px-3 py-2 font-bold text-tinta no-underline
            hover:border-tinta hover:bg-bombo;
   }
-  .enlace-menu[aria-current="page"],
-  .enlace-menu[aria-current="true"] {
+  .enlace-menu[aria-current="page"] {
     @apply border-tinta bg-sol;
   }
   .boton-menu {
@@ -120,4 +119,63 @@
   .vineta {
     @apply rounded-xl border-2 border-tinta bg-white p-5 shadow-panel;
   }
+}
+
+/* ---------- Tienda BomboChan ---------- */
+@layer components {
+  .tienda-hero, .categoria-hero {
+    @apply relative overflow-hidden rounded-2xl border-2 border-tinta bg-tinta p-7 text-white shadow-panel md:p-12;
+    background-image: radial-gradient(circle at 85% 15%, rgb(143 211 255 / .28), transparent 28%), radial-gradient(circle at 10% 100%, rgb(255 79 123 / .3), transparent 32%);
+  }
+  .tienda-hero h1, .categoria-hero h1 { @apply relative z-10 max-w-3xl text-white; }
+  .tienda-kicker { @apply mb-3 text-xs font-extrabold tracking-[.2em] text-bombo; }
+  .tienda-intro, .categoria-intro { @apply relative z-10 mt-4 max-w-2xl text-lg text-white/90; }
+  .tienda-hero .boton { @apply relative z-10 mt-7; }
+  .tienda-sello { @apply absolute -bottom-5 right-5 rotate-12 text-center font-titulos text-4xl leading-none text-sol/20 md:right-16 md:text-7xl; }
+  .seccion-cabecera { @apply mb-6 flex flex-col gap-3 md:flex-row md:items-end md:justify-between; }
+  .seccion-cabecera > p { @apply max-w-md text-sm text-tinta/75; }
+  .categorias-grid { @apply mt-6 grid gap-5 md:grid-cols-3; }
+  .categoria-tienda { @apply p-0 transition-transform hover:-translate-y-1; }
+  .categoria-enlace { @apply flex h-full gap-4 p-5 text-tinta no-underline; }
+  .categoria-icono { @apply grid size-16 shrink-0 place-items-center rounded-xl border-2 border-tinta bg-sol text-4xl; }
+  .categoria-enlace h3 { @apply text-lg; }
+  .categoria-cta { @apply mt-4 inline-block font-extrabold underline decoration-2 underline-offset-4; }
+  .productos-grid { @apply grid gap-5 sm:grid-cols-2 lg:grid-cols-3; }
+  .producto { @apply overflow-hidden p-0; }
+  .producto-arte { @apply relative grid min-h-52 place-items-center overflow-hidden border-b-2 border-tinta bg-cielo text-7xl; background-image: radial-gradient(circle at 20% 20%, white, transparent 30%), linear-gradient(135deg, transparent 45%, rgb(27 21 68 / .08) 45%); }
+  .producto-arte small { @apply absolute bottom-3 right-3 rounded-md border-2 border-tinta bg-sol px-2 py-1 text-xs font-extrabold tracking-wider text-tinta; }
+  .producto-info { @apply p-5; }
+  .producto-etiqueta { @apply mb-2 text-[.68rem] font-extrabold tracking-[.16em] text-bombo; }
+  .producto-info h3 { @apply text-lg; }
+  .producto-pie { @apply mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-tinta/15 pt-4; }
+  .producto-pie strong { @apply text-xl; }
+  .producto-demo { @apply text-xs text-tinta/60; }
+  .nota-catalogo { @apply mt-5 rounded-lg border border-tinta/20 bg-white/70 p-3 text-xs text-tinta/70; }
+  .tienda-info { @apply flex flex-col items-start justify-between gap-5 rounded-xl border-2 border-tinta bg-sol p-6 shadow-panel md:flex-row md:items-center md:p-8; }
+  .tienda-info > div { @apply max-w-2xl; }
+  .tienda-info .tienda-kicker { @apply text-tinta; }
+  .tienda-info h2 { @apply text-tinta; }
+  .boton-secundario { @apply bg-white; }
+  .categoria-hero { @apply flex min-h-64 flex-col justify-center; }
+  .categoria-hero-icon { @apply absolute right-8 top-1/2 -translate-y-1/2 rotate-12 text-8xl opacity-20 md:right-16 md:text-[10rem]; }
+  .volver-categorias { @apply mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 border-t-2 border-tinta/15 pt-5 text-sm; }
+  .volver-categorias a { @apply font-bold underline decoration-2 underline-offset-4 hover:bg-bombo; }
+  .volver-categorias a:first-child { @apply mr-auto; }
+}
+
+/* Catálogo con fotografías de merchandising real y enlaces a comercios externos */
+@layer components {
+  .producto-real { overflow: hidden; }
+  .producto-foto { @apply relative block overflow-hidden border-b-2 border-tinta bg-white; aspect-ratio: 1 / 1; }
+  .producto-foto img { @apply h-full w-full object-cover transition-transform duration-300; }
+  .producto-foto:hover img { @apply scale-105; }
+  .producto-foto span { @apply absolute bottom-3 left-3 rounded-md border-2 border-tinta bg-sol px-2 py-1 text-xs font-extrabold tracking-wider text-tinta; }
+  .boton-compra { @apply mt-1 text-sm; }
+  .anime-chips { @apply mb-7 flex flex-wrap gap-2; }
+  .anime-chips li { @apply rounded-full border-2 border-tinta bg-white px-4 py-2 text-sm font-extrabold shadow-[2px_2px_0_0_var(--color-tinta)]; }
+  .tienda-destacados { @apply grid gap-5 md:grid-cols-3; }
+  .destacado-imagen { @apply overflow-hidden rounded-xl border-2 border-tinta bg-white shadow-panel; }
+  .destacado-imagen img { @apply h-52 w-full object-cover; }
+  .destacado-imagen div { @apply p-5; }
+  .destacado-imagen h3 { @apply mb-3 text-lg; }
 }

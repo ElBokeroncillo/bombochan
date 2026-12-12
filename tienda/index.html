@@ -3,81 +3,50 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CAMBIAR en cada página: title y description únicos, con la keyword principal de la pestaña 03 -->
-    <title>Keyword principal | BomboChan</title>
-    <meta name="description" content="Descripción única de esta página (120-155 caracteres) que incluya su keyword principal." />
+    <title>Tienda de anime: figuras, pósters y ropa | BomboChan</title>
+    <meta name="description" content="Explora la tienda de anime BomboChan: figuras coleccionables, pósters y ropa para fans. Encuentra merchandising organizado por categorías." />
     <link rel="stylesheet" href="/src/style.css" />
     <script type="module" src="/src/main.js"></script>
   </head>
-
   <body>
     <a href="#contenido" class="saltar">Saltar al contenido</a>
-
-    <!-- ===================== 1. CABECERA CON MENÚ (igual en todas las páginas) ===================== -->
     <header class="cabecera">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <a href="/" class="logo">BomboChan</a>
-
-        <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
-          Menú
-        </button>
-
+        <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">Menú</button>
         <nav aria-label="Principal" class="w-full md:w-auto">
           <ul id="menu-principal" class="hidden md:flex md:gap-2">
-            <!-- En cada página, añade aria-current="page" SOLO al enlace de su sección -->
             <li><a href="/anime/" class="enlace-menu">Anime</a></li>
             <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
-            <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
+            <li><a href="/tienda/" class="enlace-menu" aria-current="page">Tienda</a></li>
           </ul>
         </nav>
       </div>
     </header>
-
     <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
-      <!-- ===================== 2. MIGAS DE PAN (todas las páginas MENOS la home) ===================== -->
-      <!-- Ejemplo para /anime/accion/ (nivel 2). Para una página de nivel 1 (p. ej. /anime/) quita el <li> del medio. -->
-      <nav aria-label="Migas de pan" class="migas mb-6">
-        <ol>
-          <li><a href="/">Inicio</a></li>
-          <li><a href="/anime/">Anime</a></li>
-          <li aria-current="page">Acción</li>
-        </ol>
-      </nav>
-
-      <!-- Un único <h1> por página, relacionado con su keyword principal -->
-      <h1>Título de la página</h1>
-
-      <section class="mt-6">
-        <h2>Primer apartado</h2>
-        <p>Contenido de la página.</p>
-      </section>
+      <nav aria-label="Migas de pan" class="migas mb-6"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Tienda</li></ol></nav>
+      <section class="tienda-hero">
+      <p class="tienda-kicker">EL RINCÓN OTAKU</p><h1>Tienda de anime: merchandising para fans</h1>
+      <p class="tienda-intro">Ropa, pósteres y figuras de merchandising de One Piece, Naruto, Dragon Ball, Demon Slayer, Jujutsu Kaisen y Chainsaw Man. Explora y compra en tiendas online reales.</p>
+      <a href="#categorias-tienda" class="boton">Explorar categorías <span aria-hidden="true">↓</span></a>
+      <span class="tienda-sello" aria-hidden="true">好き<br>ANIME<br>LOVE</span>
+    </section>
+    <section id="categorias-tienda" class="mt-12"><div class="seccion-cabecera"><div><p class="tienda-kicker">ENCUENTRA TU ESTILO</p><h2>Compra por categoría</h2></div><p>Elige el tipo de merchandising que más te gusta.</p></div>
+      <ul class="categorias-grid"><li class="categoria-tienda vineta"><a href="/tienda/figuras/" class="categoria-enlace"><span class="categoria-icono" aria-hidden="true">🧸</span><span><h3>Figuras de anime</h3><p class="mt-2">Figuras coleccionables para dar protagonismo a tus personajes favoritos.</p><span class="categoria-cta">Explorar figuras <span aria-hidden="true">→</span></span></span></a></li><li class="categoria-tienda vineta"><a href="/tienda/posters/" class="categoria-enlace"><span class="categoria-icono" aria-hidden="true">🖼️</span><span><h3>Pósters de anime</h3><p class="mt-2">Ilustraciones y láminas para decorar tu habitación o tu rincón otaku.</p><span class="categoria-cta">Ver pósters <span aria-hidden="true">→</span></span></span></a></li><li class="categoria-tienda vineta"><a href="/tienda/ropa/" class="categoria-enlace"><span class="categoria-icono" aria-hidden="true">👕</span><span><h3>Ropa de anime</h3><p class="mt-2">Camisetas y prendas inspiradas en el universo del anime.</p><span class="categoria-cta">Descubrir ropa <span aria-hidden="true">→</span></span></span></a></li></ul>
+    </section>
+    <section class="mt-12"><div class="seccion-cabecera"><div><p class="tienda-kicker">UNIVERSOS QUE NOS INSPIRAN</p><h2>Seis animes, mil formas de ser fan</h2></div><p>One Piece, Naruto, Dragon Ball, Demon Slayer, Jujutsu Kaisen y Chainsaw Man: encuentra merchandising en las categorías de BomboChan.</p></div>
+<ul class="anime-chips"><li><span>One Piece</span></li><li><span>Naruto</span></li><li><span>Dragon Ball</span></li><li><span>Demon Slayer</span></li><li><span>Jujutsu Kaisen</span></li><li><span>Chainsaw Man</span></li></ul>
+<div class="tienda-destacados"><article class="destacado-imagen"><img src="https://tamashiiweb.com/images/info/65727259a46c0.jpg" alt="Figuras coleccionables de varias series anime" width="640" height="640" loading="lazy" decoding="async"><div><p class="tienda-kicker">COLECCIONA</p><h3>Figuras para tu estantería</h3><a href="/tienda/figuras/" class="enlace">Explorar figuras →</a></div></article>
+<article class="destacado-imagen"><img src="https://www.cospa.com/images/events/pc/YQSNIYZT1SKS.jpg" alt="Camisetas y sudaderas de merchandising anime" width="640" height="640" loading="lazy" decoding="async"><div><p class="tienda-kicker">VÍSTETE DE ANIME</p><h3>Ropa para tu día a día</h3><a href="/tienda/ropa/" class="enlace">Explorar ropa →</a></div></article>
+<article class="destacado-imagen"><img src="https://ogre.natalie.mu/media/news/comic/2023/0710/kimetsu_kuji0808_16.jpg?imdensity=1&imwidth=750" alt="Colección de pósteres de personajes de anime" width="640" height="640" loading="lazy" decoding="async"><div><p class="tienda-kicker">DECORA TU ESPACIO</p><h3>Pósters y láminas</h3><a href="/tienda/posters/" class="enlace">Explorar pósters →</a></div></article></div>
+<p class="nota-catalogo">BomboChan es un escaparate informativo: cada botón de compra abre una tienda externa. Las fotografías se utilizan como referencia visual; los precios, el stock y las condiciones de compra se consultan en el comercio enlazado.</p></section>
+<section class="tienda-info mt-12"><div><p class="tienda-kicker">BOMBOCHAN</p><h2>Tu pasión, también fuera de la pantalla</h2><p class="mt-3">Desde una figura para tu estantería hasta un póster para decorar tu habitación, descubre las categorías de merchandising de anime reunidas en un mismo lugar.</p></div><a href="/anime/" class="boton boton-secundario">Descubrir anime</a></section>
     </main>
-
-    <!-- ===================== 3. PIE CON PÁGINAS LEGALES (igual en todas las páginas) ===================== -->
     <footer class="pie">
       <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
-        <div>
-          <p class="pie-titulo">BomboChan</p>
-          <p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p>
-        </div>
-
-        <nav aria-label="Secciones del sitio">
-          <p class="pie-titulo">Secciones</p>
-          <ul class="space-y-1">
-            <li><a href="/anime/">Anime</a></li>
-            <li><a href="/noticias/">Noticias</a></li>
-            <li><a href="/tienda/">Tienda</a></li>
-          </ul>
-        </nav>
-
-        <nav aria-label="Información legal">
-          <p class="pie-titulo">Legal</p>
-          <ul class="space-y-1">
-            <li><a href="/aviso-legal/">Aviso legal</a></li>
-            <li><a href="/politica-de-privacidad/">Política de privacidad</a></li>
-            <li><a href="/politica-de-cookies/">Política de cookies</a></li>
-          </ul>
-        </nav>
+        <div><p class="pie-titulo">BomboChan</p><p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p></div>
+        <nav aria-label="Secciones del sitio"><p class="pie-titulo">Secciones</p><ul class="space-y-1"><li><a href="/anime/">Anime</a></li><li><a href="/noticias/">Noticias</a></li><li><a href="/tienda/">Tienda</a></li></ul></nav>
+        <nav aria-label="Información legal"><p class="pie-titulo">Legal</p><ul class="space-y-1"><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li></ul></nav>
       </div>
       <p class="border-t border-papel/20 px-4 py-4 text-center text-sm">© 2026 BomboChan. Todos los derechos reservados.</p>
     </footer>
