@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Página principal -->
+  <url>
+    <loc>https://bombochan.es.vercel.app/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <!-- Anime -->
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/accion/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/fantasia/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/romance/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/misterio/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/comedia/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/anime/deportes/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <!-- Noticias -->
+  <url>
+    <loc>https://bombochan.es.vercel.app/noticias/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/noticias/tendencias/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/noticias/daily-update/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <!-- Tienda -->
+  <url>
+    <loc>https://bombochan.es.vercel.app/tienda/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/tienda/figuras/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/tienda/posters/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bombochan.es.vercel.app/tienda/ropa/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+</urlset>
