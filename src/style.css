@@ -53,7 +53,8 @@
     @apply block rounded-lg border-2 border-transparent px-3 py-2 font-bold text-tinta no-underline
            hover:border-tinta hover:bg-bombo;
   }
-  .enlace-menu[aria-current="page"] {
+  .enlace-menu[aria-current="page"],
+  .enlace-menu[aria-current="true"] {
     @apply border-tinta bg-sol;
   }
   .boton-menu {
