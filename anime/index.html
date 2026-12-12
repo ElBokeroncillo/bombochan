@@ -1,85 +1,414 @@
+
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- CAMBIAR en cada página: title y description únicos, con la keyword principal de la pestaña 03 -->
-    <title>Keyword principal | BomboChan</title>
-    <meta name="description" content="Descripción única de esta página (120-155 caracteres) que incluya su keyword principal." />
-    <link rel="stylesheet" href="/src/style.css" />
-    <script type="module" src="/src/main.js"></script>
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre tus animes favoritos en Bombochan. Acción, fantasía, romance, misterio, comedia y deportes.">
+  <title>Anime | Bombochan</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
 
-  <body>
-    <a href="#contenido" class="saltar">Saltar al contenido</a>
+<body>
 
-    <!-- ===================== 1. CABECERA CON MENÚ (igual en todas las páginas) ===================== -->
-    <header class="cabecera">
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
-        <a href="/" class="logo">BomboChan</a>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-        <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
-          Menú
-        </button>
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 p-4">
+      <a href="/" class="logo">BOMBOCHAN</a>
 
-        <nav aria-label="Principal" class="w-full md:w-auto">
-          <ul id="menu-principal" class="hidden md:flex md:gap-2">
-            <!-- En cada página, añade aria-current="page" SOLO al enlace de su sección -->
-            <li><a href="/anime/" class="enlace-menu">Anime</a></li>
-            <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
-            <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
-          </ul>
-        </nav>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="/" class="enlace-menu">Inicio</a>
+        <a href="/anime.html" class="enlace-menu" aria-current="page">Anime</a>
+        <a href="/tienda.html" class="enlace-menu">Tienda</a>
+        <a href="/privacidad.html" class="enlace-menu">Legal</a>
       </div>
-    </header>
+    </nav>
+  </header>
 
-    <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
-      <!-- ===================== 2. MIGAS DE PAN (todas las páginas MENOS la home) ===================== -->
-      <!-- Ejemplo para /anime/accion/ (nivel 2). Para una página de nivel 1 (p. ej. /anime/) quita el <li> del medio. -->
-      <nav aria-label="Migas de pan" class="migas mb-6">
-        <ol>
+  <main id="contenido" class="mx-auto max-w-7xl space-y-12 px-4 py-10">
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero">
+      <p class="mb-3 font-bold uppercase tracking-widest text-sol">
+        El universo del anime
+      </p>
+      <h1 class="mb-5">¡Encuentra tu próximo anime favorito!</h1>
+      <p class="max-w-2xl text-lg">
+        Desde batallas épicas hasta historias que te harán llorar.
+        Explora nuestro catálogo y descubre nuevas aventuras.
+      </p>
+    </section>
+
+    <!-- NAVEGACIÓN POR CATEGORÍAS -->
+    <nav class="vineta" aria-label="Categorías de anime">
+      <h2 class="mb-4">Explora por categorías</h2>
+      <div class="flex flex-wrap gap-3">
+        <a class="boton" href="#accion">Acción</a>
+        <a class="boton" href="#fantasia">Fantasía</a>
+        <a class="boton" href="#romance">Romance</a>
+        <a class="boton" href="#misterio">Misterio</a>
+        <a class="boton" href="#comedia">Comedia</a>
+        <a class="boton" href="#deportes">Deportes</a>
+      </div>
+    </nav>
+
+    <!-- ACCIÓN -->
+    <section id="accion" class="categoria-anime">
+      <div class="cabecera-categoria">
+        <h2>⚔️ Acción</h2>
+        <p>Combates, aventuras y protagonistas extraordinarios.</p>
+      </div>
+
+      <div class="rejilla-anime">
+
+        <a href="/anime/accion/attack-on-titan/" class="tarjeta-anime">
+          <img src="/img/anime/attack-on-titan.webp" alt="Attack on Titan">
+          <div><h3>Attack on Titan</h3><p>La humanidad lucha por sobrevivir frente a unos gigantes que amenazan con devorarla.</p></div>
+        </a>
+
+        <a href="/anime/accion/demon-slayer/" class="tarjeta-anime">
+          <img src="/img/anime/demon-slayer.webp" alt="Demon Slayer">
+          <div><h3>Demon Slayer</h3><p>Tanjiro emprende un viaje para salvar a su hermana y combatir a los demonios.</p></div>
+        </a>
+
+        <a href="/anime/accion/jujutsu-kaisen/" class="tarjeta-anime">
+          <img src="/img/anime/jujutsu-kaisen.webp" alt="Jujutsu Kaisen">
+          <div><h3>Jujutsu Kaisen</h3><p>Un estudiante se adentra en el mundo de las maldiciones y los hechiceros.</p></div>
+        </a>
+
+        <a href="/anime/accion/dragon-ball-z/" class="tarjeta-anime">
+          <img src="/img/anime/dragon-ball-z.webp" alt="Dragon Ball Z">
+          <div><h3>Dragon Ball Z</h3><p>Goku y sus amigos protegen la Tierra de poderosos enemigos.</p></div>
+        </a>
+
+        <a href="/anime/accion/my-hero-academia/" class="tarjeta-anime">
+          <img src="/img/anime/my-hero-academia.webp" alt="My Hero Academia">
+          <div><h3>My Hero Academia</h3><p>Izuku sueña con convertirse en héroe en un mundo lleno de superpoderes.</p></div>
+        </a>
+
+        <a href="/anime/accion/bleach/" class="tarjeta-anime">
+          <img src="/img/anime/bleach.webp" alt="Bleach">
+          <div><h3>Bleach</h3><p>Ichigo obtiene poderes de shinigami y comienza a proteger a los vivos y a los espíritus.</p></div>
+        </a>
+
+        <a href="/anime/accion/tokyo-ghoul/" class="tarjeta-anime">
+          <img src="/img/anime/tokyo-ghoul.webp" alt="Tokyo Ghoul">
+          <div><h3>Tokyo Ghoul</h3><p>Un joven debe adaptarse a una nueva realidad tras convertirse en mitad humano y mitad ghoul.</p></div>
+        </a>
+
+        <a href="/anime/accion/chainsaw-man/" class="tarjeta-anime">
+          <img src="/img/anime/chainsaw-man.webp" alt="Chainsaw Man">
+          <div><h3>Chainsaw Man</h3><p>Denji se convierte en cazador de demonios con poderes muy particulares.</p></div>
+        </a>
+
+        <a href="/anime/accion/naruto/" class="tarjeta-anime">
+          <img src="/img/anime/naruto.webp" alt="Naruto">
+          <div><h3>Naruto</h3><p>Un joven ninja lucha por conseguir el reconocimiento de su aldea.</p></div>
+        </a>
+
+        <a href="/anime/accion/naruto-shippuden/" class="tarjeta-anime">
+          <img src="/img/anime/naruto-shippuden.webp" alt="Naruto Shippuden">
+          <div><h3>Naruto Shippuden</h3><p>Naruto regresa más fuerte y se enfrenta a amenazas que ponen en peligro el mundo ninja.</p></div>
+        </a>
+
+        <a href="/anime/accion/hunter-x-hunter/" class="tarjeta-anime">
+          <img src="/img/anime/hunter-x-hunter.webp" alt="Hunter x Hunter">
+          <div><h3>Hunter x Hunter</h3><p>Gon comienza una aventura para convertirse en Hunter y encontrar a su padre.</p></div>
+        </a>
+
+        <a href="/anime/accion/one-piece/" class="tarjeta-anime">
+          <img src="/img/anime/one-piece.webp" alt="One Piece">
+          <div><h3>One Piece</h3><p>Luffy y su tripulación navegan en busca del legendario tesoro One Piece.</p></div>
+        </a>
+
+        <a href="/anime/accion/jojos-bizarre-adventure/" class="tarjeta-anime">
+          <img src="/img/anime/jojos-bizarre-adventure.webp" alt="JoJo's Bizarre Adventure">
+          <div><h3>JoJo's Bizarre Adventure</h3><p>La familia Joestar protagoniza aventuras sobrenaturales a través de generaciones.</p></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- FANTASÍA -->
+    <section id="fantasia" class="categoria-anime">
+      <div class="cabecera-categoria">
+        <h2>🪄 Fantasía</h2>
+        <p>Magia, mundos extraordinarios y criaturas increíbles.</p>
+      </div>
+
+      <div class="rejilla-anime">
+
+        <a href="/anime/fantasia/sword-art-online/" class="tarjeta-anime">
+          <img src="/img/anime/sword-art-online.webp" alt="Sword Art Online">
+          <div><h3>Sword Art Online</h3><p>Los jugadores quedan atrapados en un videojuego de realidad virtual.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/fullmetal-alchemist-brotherhood/" class="tarjeta-anime">
+          <img src="/img/anime/fullmetal-alchemist-brotherhood.webp" alt="Fullmetal Alchemist Brotherhood">
+          <div><h3>Fullmetal Alchemist: Brotherhood</h3><p>Dos hermanos buscan recuperar sus cuerpos mediante la alquimia.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/re-zero/" class="tarjeta-anime">
+          <img src="/img/anime/re-zero.webp" alt="Re:Zero">
+          <div><h3>Re:Zero</h3><p>Subaru descubre que puede regresar en el tiempo cada vez que muere.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/solo-leveling/" class="tarjeta-anime">
+          <img src="/img/anime/solo-leveling.webp" alt="Solo Leveling">
+          <div><h3>Solo Leveling</h3><p>Un cazador considerado débil obtiene la capacidad de subir de nivel.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/that-time-i-got-reincarnated-as-a-slime/" class="tarjeta-anime">
+          <img src="/img/anime/that-time-i-got-reincarnated-as-a-slime.webp" alt="That Time I Got Reincarnated as a Slime">
+          <div><h3>That Time I Got Reincarnated as a Slime</h3><p>Un hombre renace en otro mundo convertido en un slime con poderes especiales.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/no-game-no-life/" class="tarjeta-anime">
+          <img src="/img/anime/no-game-no-life.webp" alt="No Game No Life">
+          <div><h3>No Game No Life</h3><p>Dos hermanos expertos en videojuegos llegan a un mundo donde todo se decide jugando.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/frieren/" class="tarjeta-anime">
+          <img src="/img/anime/frieren.webp" alt="Frieren">
+          <div><h3>Frieren</h3><p>Una elfa maga reflexiona sobre el tiempo y los vínculos después de una gran aventura.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/sailor-moon/" class="tarjeta-anime">
+          <img src="/img/anime/sailor-moon.webp" alt="Sailor Moon">
+          <div><h3>Sailor Moon</h3><p>Usagi descubre su destino como guerrera mágica y protectora del universo.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/pokemon/" class="tarjeta-anime">
+          <img src="/img/anime/pokemon.webp" alt="Pokémon">
+          <div><h3>Pokémon</h3><p>Ash recorre el mundo acompañado de sus Pokémon para convertirse en un gran entrenador.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/fairy-tail/" class="tarjeta-anime">
+          <img src="/img/anime/fairy-tail.webp" alt="Fairy Tail">
+          <div><h3>Fairy Tail</h3><p>Un gremio de magos vive aventuras llenas de amistad, magia y desafíos.</p></div>
+        </a>
+
+        <a href="/anime/fantasia/inuyasha/" class="tarjeta-anime">
+          <img src="/img/anime/inuyasha.webp" alt="Inuyasha">
+          <div><h3>Inuyasha</h3><p>Kagome viaja al Japón feudal y conoce a un hanyō en busca de fragmentos mágicos.</p></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ROMANCE -->
+    <section id="romance" class="categoria-anime">
+      <div class="cabecera-categoria">
+        <h2>💕 Romance</h2>
+        <p>Historias de amor, amistad y emociones inolvidables.</p>
+      </div>
+
+      <div class="rejilla-anime">
+
+        <a href="/anime/romance/your-lie-in-april/" class="tarjeta-anime">
+          <img src="/img/anime/your-lie-in-april.webp" alt="Your Lie in April">
+          <div><h3>Your Lie in April</h3><p>Un pianista encuentra inspiración de nuevo gracias a una joven violinista.</p></div>
+        </a>
+
+        <a href="/anime/romance/toradora/" class="tarjeta-anime">
+          <img src="/img/anime/toradora.webp" alt="Toradora">
+          <div><h3>Toradora</h3><p>Dos estudiantes unen fuerzas para conquistar a las personas que les gustan.</p></div>
+        </a>
+
+        <a href="/anime/romance/your-name/" class="tarjeta-anime">
+          <img src="/img/anime/your-name.webp" alt="Your Name">
+          <div><h3>Your Name</h3><p>Dos jóvenes comienzan a intercambiar sus cuerpos misteriosamente.</p></div>
+        </a>
+
+        <a href="/anime/romance/a-silent-voice/" class="tarjeta-anime">
+          <img src="/img/anime/a-silent-voice.webp" alt="A Silent Voice">
+          <div><h3>A Silent Voice</h3><p>Un joven busca redimirse y reconstruir su relación con una antigua compañera.</p></div>
+        </a>
+
+        <a href="/anime/romance/horimiya/" class="tarjeta-anime">
+          <img src="/img/anime/horimiya.webp" alt="Horimiya">
+          <div><h3>Horimiya</h3><p>Dos compañeros descubren sus verdaderas personalidades y se enamoran.</p></div>
+        </a>
+
+        <a href="/anime/romance/fruits-basket/" class="tarjeta-anime">
+          <img src="/img/anime/fruits-basket.webp" alt="Fruits Basket">
+          <div><h3>Fruits Basket</h3><p>Tohru descubre el secreto de una familia marcada por una antigua maldición.</p></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- MISTERIO -->
+    <section id="misterio" class="categoria-anime">
+      <div class="cabecera-categoria">
+        <h2>🔍 Misterio</h2>
+        <p>Secretos, investigaciones y giros inesperados.</p>
+      </div>
+
+      <div class="rejilla-anime">
+
+        <a href="/anime/misterio/death-note/" class="tarjeta-anime">
+          <img src="/img/anime/death-note.webp" alt="Death Note">
+          <div><h3>Death Note</h3><p>Un estudiante encuentra un cuaderno capaz de acabar con la vida de cualquier persona.</p></div>
+        </a>
+
+        <a href="/anime/misterio/steins-gate/" class="tarjeta-anime">
+          <img src="/img/anime/steins-gate.webp" alt="Steins Gate">
+          <div><h3>Steins;Gate</h3><p>Un grupo de amigos descubre una forma de enviar mensajes al pasado.</p></div>
+        </a>
+
+        <a href="/anime/misterio/erased/" class="tarjeta-anime">
+          <img src="/img/anime/erased.webp" alt="Erased">
+          <div><h3>Erased</h3><p>Un joven regresa a su infancia para evitar una serie de tragedias.</p></div>
+        </a>
+
+        <a href="/anime/misterio/code-geass/" class="tarjeta-anime">
+          <img src="/img/anime/code-geass.webp" alt="Code Geass">
+          <div><h3>Code Geass</h3><p>Lelouch obtiene un poder extraordinario y planea cambiar el destino de su mundo.</p></div>
+        </a>
+
+        <a href="/anime/misterio/the-promised-neverland/" class="tarjeta-anime">
+          <img src="/img/anime/the-promised-neverland.webp" alt="The Promised Neverland">
+          <div><h3>The Promised Neverland</h3><p>Un grupo de niños descubre un terrible secreto sobre el orfanato donde vive.</p></div>
+        </a>
+
+        <a href="/anime/misterio/psycho-pass/" class="tarjeta-anime">
+          <img src="/img/anime/psycho-pass.webp" alt="Psycho Pass">
+          <div><h3>Psycho-Pass</h3><p>En una sociedad futurista, la policía controla la criminalidad mediante un sistema predictivo.</p></div>
+        </a>
+
+        <a href="/anime/misterio/detective-conan/" class="tarjeta-anime">
+          <img src="/img/anime/detective-conan.webp" alt="Detective Conan">
+          <div><h3>Detective Conan</h3><p>Un detective adolescente queda atrapado en el cuerpo de un niño y sigue resolviendo casos.</p></div>
+        </a>
+
+        <a href="/anime/misterio/the-apothecary-diaries/" class="tarjeta-anime">
+          <img src="/img/anime/the-apothecary-diaries.webp" alt="The Apothecary Diaries">
+          <div><h3>The Apothecary Diaries</h3><p>Maomao utiliza sus conocimientos de medicina para resolver misterios en el palacio imperial.</p></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- COMEDIA -->
+    <section id="comedia" class="categoria-anime">
+      <div class="cabecera-categoria">
+        <h2>😂 Comedia</h2>
+        <p>Risas, situaciones absurdas y personajes inolvidables.</p>
+      </div>
+
+      <div class="rejilla-anime">
+
+        <a href="/anime/comedia/spy-x-family/" class="tarjeta-anime">
+          <img src="/img/anime/spy-x-family.webp" alt="Spy x Family">
+          <div><h3>Spy x Family</h3><p>Un espía crea una familia falsa sin saber que cada miembro esconde un secreto.</p></div>
+        </a>
+
+        <a href="/anime/comedia/one-punch-man/" class="tarjeta-anime">
+          <img src="/img/anime/one-punch-man.webp" alt="One Punch Man">
+          <div><h3>One Punch Man</h3><p>Saitama es un héroe tan poderoso que puede derrotar a cualquier enemigo de un solo golpe.</p></div>
+        </a>
+
+        <a href="/anime/comedia/mob-psycho-100/" class="tarjeta-anime">
+          <img src="/img/anime/mob-psycho-100.webp" alt="Mob Psycho 100">
+          <div><h3>Mob Psycho 100</h3><p>Un estudiante con poderes psíquicos intenta llevar una vida normal.</p></div>
+        </a>
+
+        <a href="/anime/comedia/kaguya-sama-love-is-war/" class="tarjeta-anime">
+          <img src="/img/anime/kaguya-sama-love-is-war.webp" alt="Kaguya Sama Love is War">
+          <div><h3>Kaguya-sama: Love is War</h3><p>Dos estudiantes enamorados compiten para conseguir que el otro confiese primero.</p></div>
+        </a>
+
+        <a href="/anime/comedia/the-disastrous-life-of-saiki-k/" class="tarjeta-anime">
+          <img src="/img/anime/the-disastrous-life-of-saiki-k.webp" alt="The Disastrous Life of Saiki K">
+          <div><h3>The Disastrous Life of Saiki K.</h3><p>Un adolescente con poderes psíquicos intenta evitar cualquier complicación en su vida.</p></div>
+        </a>
+
+        <a href="/anime/comedia/gintama/" class="tarjeta-anime">
+          <img src="/img/anime/gintama.webp" alt="Gintama">
+          <div><h3>Gintama</h3><p>Gintoki y sus compañeros viven disparatadas aventuras en un Japón alternativo.</p></div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- DEPORTES -->
+    <section id="deportes" class="categoria-anime">
+      <div class="cabecera-categoria">
+        <h2>🏆 Deportes</h2>
+        <p>Superación, competición y pasión por el deporte.</p>
+      </div>
+
+      <div class="rejilla-anime">
+
+        <a href="/anime/deportes/haikyuu/" class="tarjeta-anime">
+          <img src="/img/anime/haikyuu.webp" alt="Haikyuu">
+          <div><h3>Haikyuu!!</h3><p>Hinata sueña con convertirse en un gran jugador de voleibol.</p></div>
+        </a>
+
+        <a href="/anime/deportes/blue-lock/" class="tarjeta-anime">
+          <img src="/img/anime/blue-lock.webp" alt="Blue Lock">
+          <div><h3>Blue Lock</h3><p>Un grupo de jóvenes futbolistas compite para convertirse en el mejor delantero de Japón.</p></div>
+        </a>
+
+        <a href="/anime/deportes/slam-dunk/" class="tarjeta-anime">
+          <img src="/img/anime/slam-dunk.webp" alt="Slam Dunk">
+          <div><h3>Slam Dunk</h3><p>Hanamichi descubre su pasión por el baloncesto al entrar en el equipo de su instituto.</p></div>
+        </a>
+
+        <a href="/anime/deportes/kuroko-no-basket/" class="tarjeta-anime">
+          <img src="/img/anime/kuroko-no-basket.webp" alt="Kuroko no Basket">
+          <div><h3>Kuroko no Basket</h3><p>Kuroko y Kagami buscan llevar a su equipo de baloncesto hasta lo más alto.</p></div>
+        </a>
+
+        <a href="/anime/deportes/captain-tsubasa/" class="tarjeta-anime">
+          <img src="/img/anime/captain-tsubasa.webp" alt="Captain Tsubasa">
+          <div><h3>Captain Tsubasa</h3><p>Oliver Atom persigue su sueño de convertirse en una estrella del fútbol.</p></div>
+        </a>
+
+        <a href="/anime/deportes/hajime-no-ippo/" class="tarjeta-anime">
+          <img src="/img/anime/hajime-no-ippo.webp" alt="Hajime no Ippo">
+          <div><h3>Hajime no Ippo</h3><p>Ippo descubre el boxeo y comienza un camino de esfuerzo para convertirse en campeón.</p></div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie mt-12">
+    <div class="mx-auto grid max-w-7xl gap-8 px-6 py-10 md:grid-cols-3">
+      <div>
+        <p class="pie-titulo">BOMBOCHAN</p>
+        <p>Tu rincón favorito del universo anime.</p>
+      </div>
+
+      <div>
+        <p class="pie-titulo">Explora</p>
+        <ul class="space-y-2">
           <li><a href="/">Inicio</a></li>
-          <li><a href="/anime/">Anime</a></li>
-          <li aria-current="page">Acción</li>
-        </ol>
-      </nav>
-
-      <!-- Un único <h1> por página, relacionado con su keyword principal -->
-      <h1>Título de la página</h1>
-
-      <section class="mt-6">
-        <h2>Primer apartado</h2>
-        <p>Contenido de la página.</p>
-      </section>
-    </main>
-
-    <!-- ===================== 3. PIE CON PÁGINAS LEGALES (igual en todas las páginas) ===================== -->
-    <footer class="pie">
-      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
-        <div>
-          <p class="pie-titulo">BomboChan</p>
-          <p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p>
-        </div>
-
-        <nav aria-label="Secciones del sitio">
-          <p class="pie-titulo">Secciones</p>
-          <ul class="space-y-1">
-            <li><a href="/anime/">Anime</a></li>
-            <li><a href="/noticias/">Noticias</a></li>
-            <li><a href="/tienda/">Tienda</a></li>
-          </ul>
-        </nav>
-
-        <nav aria-label="Información legal">
-          <p class="pie-titulo">Legal</p>
-          <ul class="space-y-1">
-            <li><a href="/aviso-legal/">Aviso legal</a></li>
-            <li><a href="/politica-de-privacidad/">Política de privacidad</a></li>
-            <li><a href="/politica-de-cookies/">Política de cookies</a></li>
-          </ul>
-        </nav>
+          <li><a href="/anime.html">Anime</a></li>
+          <li><a href="/tienda.html">Tienda</a></li>
+        </ul>
       </div>
-      <p class="border-t border-papel/20 px-4 py-4 text-center text-sm">© 2026 BomboChan. Todos los derechos reservados.</p>
-    </footer>
-  </body>
+
+      <div>
+        <p class="pie-titulo">Información legal</p>
+        <ul class="space-y-2">
+          <li><a href="/privacidad.html">Política de privacidad</a></li>
+          <li><a href="/cookies.html">Política de cookies</a></li>
+          <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-papel/30 px-4 py-4 text-center text-sm">
+      © 2026 Bombochan. Todos los derechos reservados.
+    </div>
+  </footer>
+
+</body>
 </html>
