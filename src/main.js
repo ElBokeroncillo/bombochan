@@ -1,3 +1,6 @@
+
+import './style.css'
+
 // Menú desplegable en móvil: muestra u oculta la lista de enlaces.
 const boton = document.querySelector('#menu-boton')
 const menu = document.querySelector('#menu-principal')
