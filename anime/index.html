@@ -16,26 +16,40 @@
   <!-- /Open Graph -->
   <title>Anime | Bombochan</title>
   <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
 </head>
 
 <body>
 
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <!-- CABECERA -->
+  <!-- CABECERA GLOBAL: se mantiene igual en Anime, Noticias y Tienda -->
   <header class="cabecera">
-    <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 p-4">
-      <a href="/" class="logo">BOMBOCHAN</a>
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+      <a href="/" class="logo">BomboChan</a>
 
-      <div class="flex flex-wrap items-center gap-2">
-        <a href="/" class="enlace-menu">Inicio</a>
-        <a href="/anime.html" class="enlace-menu" aria-current="page">Anime</a>
-        <a href="/tienda.html" class="enlace-menu">Tienda</a>
-      </div>
-    </nav>
+      <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
+        Menú
+      </button>
+
+      <nav aria-label="Principal" class="w-full md:w-auto">
+        <ul id="menu-principal" class="hidden md:flex md:gap-2">
+          <li><a href="/anime/" class="enlace-menu" aria-current="page">Anime</a></li>
+          <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
+          <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="contenido" class="mx-auto max-w-7xl space-y-12 px-4 py-10">
+    <!-- Migas de pan: la navegación principal permanece fija y las migas indican la ubicación -->
+    <nav aria-label="Migas de pan" class="migas mb-6">
+      <ol>
+        <li><a href="/">Inicio</a></li>
+        <li aria-current="page">Anime</li>
+      </ol>
+    </nav>
 
     <!-- PRESENTACIÓN -->
     <section class="hero">
@@ -398,8 +412,8 @@
         <p class="pie-titulo">Explora</p>
         <ul class="space-y-2">
           <li><a href="/">Inicio</a></li>
-          <li><a href="/anime.html">Anime</a></li>
-          <li><a href="/tienda.html">Tienda</a></li>
+          <li><a href="/anime/">Anime</a></li>
+          <li><a href="/tienda/">Tienda</a></li>
         </ul>
       </div>
 
