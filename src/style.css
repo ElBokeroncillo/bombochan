@@ -5,16 +5,16 @@
 
 /* ---------- 1. Tokens de diseño ---------- */
 @theme {
-  --color-papel: #f1f0ff;
-  --color-tinta: #1b1544;
-  --color-bombo: #ff4f7b;
-  --color-sol: #ffd43b;
-  --color-cielo: #8fd3ff;
+  --color-papel: #f1f0ff;   /* fondo de página: lavanda muy clara, como papel de manga */
+  --color-tinta: #1b1544;   /* texto y bordes: azul-violeta oscuro, la "tinta" */
+  --color-bombo: #ff4f7b;   /* acento principal: rosa intenso (hover, botones) */
+  --color-sol: #ffd43b;     /* acento secundario: amarillo (página activa) */
+  --color-cielo: #8fd3ff;   /* acento de apoyo: azul claro (etiquetas, detalles) */
 
   --font-titulos: "Dela Gothic One", system-ui, sans-serif;
   --font-cuerpo: "Nunito Sans Variable", system-ui, sans-serif;
 
-  --shadow-panel: 4px 4px 0 0 var(--color-tinta);
+  --shadow-panel: 4px 4px 0 0 var(--color-tinta); /* sombra dura de "viñeta" */
 }
 
 /* ---------- 2. Estilos base ---------- */
@@ -22,15 +22,14 @@
   body {
     @apply bg-papel text-tinta font-cuerpo text-base leading-relaxed antialiased;
   }
-
   h1, h2, h3 {
     @apply font-titulos leading-tight;
   }
-
   h1 { @apply text-3xl md:text-5xl; }
   h2 { @apply text-2xl md:text-3xl; }
   h3 { @apply text-xl; }
 
+  /* Foco visible para quien navega con teclado */
   :focus-visible {
     @apply outline-3 outline-offset-2 outline-bombo;
   }
@@ -38,67 +37,68 @@
 
 /* ---------- 3. Componentes reutilizables ---------- */
 @layer components {
+  /* Enlace "saltar al contenido": solo se ve al tabular */
   .saltar {
-    @apply absolute left-4 top-0 z-50 -translate-y-full rounded-b-lg bg-sol px-4 py-2 font-bold focus:translate-y-0;
+    @apply absolute left-4 top-0 z-50 -translate-y-full rounded-b-lg bg-sol px-4 py-2 font-bold
+           focus:translate-y-0;
   }
 
+  /* Cabecera */
   .cabecera {
     @apply border-b-4 border-tinta bg-white;
   }
-
   .logo {
     @apply font-titulos text-2xl text-tinta no-underline;
   }
-
   .enlace-menu {
-    @apply block rounded-lg border-2 border-transparent px-3 py-2 font-bold text-tinta no-underline hover:border-tinta hover:bg-bombo;
+    @apply block rounded-lg border-2 border-transparent px-3 py-2 font-bold text-tinta no-underline
+           hover:border-tinta hover:bg-bombo;
   }
-
   .enlace-menu[aria-current="page"] {
     @apply border-tinta bg-sol;
   }
-
   .boton-menu {
     @apply rounded-lg border-2 border-tinta bg-sol px-3 py-2 font-bold shadow-panel md:hidden;
   }
 
+  /* Migas de pan */
   .migas ol {
     @apply flex flex-wrap items-center gap-x-2 text-sm;
   }
-
   .migas li + li::before {
     content: "/";
     @apply mr-2 text-tinta/60;
   }
-
   .migas a {
     @apply underline decoration-2 underline-offset-2 hover:bg-bombo;
   }
-
   .migas [aria-current="page"] {
     @apply font-bold;
   }
 
+  /* Pie */
   .pie {
     @apply border-t-4 border-tinta bg-tinta text-papel;
   }
-
   .pie a {
     @apply underline underline-offset-2 hover:bg-bombo hover:text-tinta;
   }
-
   .pie-titulo {
     @apply mb-2 font-titulos text-lg text-sol;
   }
 
+  /* Enlace dentro de un texto */
   .enlace {
     @apply font-bold underline decoration-2 underline-offset-2 hover:bg-bombo;
   }
 
+  /* Botón de llamada a la acción (es un enlace con aspecto de botón) */
   .boton {
-    @apply inline-block rounded-lg border-2 border-tinta bg-bombo px-5 py-3 font-bold text-tinta no-underline shadow-panel hover:bg-sol;
+    @apply inline-block rounded-lg border-2 border-tinta bg-bombo px-5 py-3 font-bold text-tinta
+           no-underline shadow-panel hover:bg-sol;
   }
 
+  /* Portada de la home: imagen de fondo decorativa con una capa oscura para que el texto se lea */
   .hero {
     @apply rounded-xl border-2 border-tinta px-6 py-16 text-white shadow-panel md:px-12 md:py-28;
     background-color: var(--color-tinta);
@@ -108,17 +108,17 @@
     background-size: cover;
     background-position: center right;
   }
+  @media (min-width: 48rem) {
+    .hero {
+      background-image:
+        linear-gradient(90deg, rgb(27 21 68 / 0.9), rgb(27 21 68 / 0.6) 55%, rgb(27 21 68 / 0.1)),
+        url("/img/fondo-home-barco-pirata.webp");
+    }
+  }
 
+  /* Viñeta: caja con borde y sombra dura para contenido destacado */
   .vineta {
     @apply rounded-xl border-2 border-tinta bg-white p-5 shadow-panel;
-  }
-}
-
-@media (min-width: 48rem) {
-  .hero {
-    background-image:
-      linear-gradient(90deg, rgb(27 21 68 / 0.9), rgb(27 21 68 / 0.6) 55%, rgb(27 21 68 / 0.1)),
-      url("/img/fondo-home-barco-pirata.webp");
   }
 }
 
@@ -128,7 +128,6 @@
     @apply relative overflow-hidden rounded-2xl border-2 border-tinta bg-tinta p-7 text-white shadow-panel md:p-12;
     background-image: radial-gradient(circle at 85% 15%, rgb(143 211 255 / .28), transparent 28%), radial-gradient(circle at 10% 100%, rgb(255 79 123 / .3), transparent 32%);
   }
-
   .tienda-hero h1, .categoria-hero h1 { @apply relative z-10 max-w-3xl text-white; }
   .tienda-kicker { @apply mb-3 text-xs font-extrabold tracking-[.2em] text-bombo; }
   .tienda-intro, .categoria-intro { @apply relative z-10 mt-4 max-w-2xl text-lg text-white/90; }
@@ -165,12 +164,26 @@
   .volver-categorias a:first-child { @apply mr-auto; }
 }
 
-/* Catálogo con fotografías de merchandising real */
+/* Catálogo con fotografías de merchandising real y enlaces a comercios externos */
 @layer components {
   .producto-real { overflow: hidden; }
   .producto-foto { @apply relative block overflow-hidden border-b-2 border-tinta bg-white; aspect-ratio: 1 / 1; }
   .producto-foto img { @apply h-full w-full object-cover transition-transform duration-300; }
   .producto-foto:hover img { @apply scale-105; }
+
+  /* Figuras: ampliar el encuadre para recortar los márgenes blancos
+     que ya vienen dentro de las fotografías originales. */
+  .pagina-figuras .productos-grid > li:nth-child(1) .producto-foto img {
+    transform: scale(1.40);
+    object-position: center 62%;
+  }
+  .pagina-figuras .productos-grid > li:nth-child(2) .producto-foto img {
+    transform: scale(1.40);
+    object-position: center center;
+  }
+  .pagina-figuras .productos-grid > li .producto-foto:hover img {
+    transform: scale(1.46);
+  }
   .producto-foto span { @apply absolute bottom-3 left-3 rounded-md border-2 border-tinta bg-sol px-2 py-1 text-xs font-extrabold tracking-wider text-tinta; }
   .boton-compra { @apply mt-1 text-sm; }
   .anime-chips { @apply mb-7 flex flex-wrap gap-2; }
