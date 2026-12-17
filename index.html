@@ -1,161 +1,174 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anime: dónde verlo, noticias y tienda | BomboChan</title>
-    <meta name="description" content="Todo sobre anime en español: elige género, descubre dónde verlo, sigue las noticias y estrenos del mundillo y compra figuras, pósters y ropa en BomboChan.">
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="BomboChan">
-    <meta property="og:title" content="Anime: dónde verlo, noticias y tienda | BomboChan">
-    <meta property="og:description" content="Todo sobre anime en español: elige género, descubre dónde verlo, sigue las noticias y estrenos del mundillo y compra figuras, pósters y ropa en BomboChan.">
-    <meta property="og:url" content="https://bombochan.vercel.app/">
-    <meta property="og:image" content="https://bombochan.vercel.app/img/bombochan-og-portada.jpg">
-    <meta property="og:image:alt" content="BomboChan: tu guía de anime en español, con una bomba sonriente como mascota">
-    <!-- /Open Graph -->
-    <link rel="preload" as="image" href="/img/fondo-home-barco-pirata.webp" type="image/webp">
-    <link rel="stylesheet" href="/src/style.css">
-    <script type="module" src="/src/main.js"></script>
-  </head>
 
-  <body>
-    <a href="#contenido" class="saltar">Saltar al contenido</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime: dónde verlo, noticias y tienda | BomboChan</title>
+  <meta name="description"
+    content="Todo sobre anime en español: elige género, descubre dónde verlo, sigue las noticias y estrenos del mundillo y compra figuras, pósters y ropa en BomboChan.">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BomboChan">
+  <meta property="og:title" content="Anime: dónde verlo, noticias y tienda | BomboChan">
+  <meta property="og:description"
+    content="Todo sobre anime en español: elige género, descubre dónde verlo, sigue las noticias y estrenos del mundillo y compra figuras, pósters y ropa en BomboChan.">
+  <meta property="og:url" content="https://bombochan.vercel.app/">
+  <meta property="og:image" content="https://bombochan.vercel.app/img/bombochan-og-portada.jpg">
+  <meta property="og:image:alt" content="BomboChan: tu guía de anime en español, con una bomba sonriente como mascota">
+  <!-- /Open Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "BomboChan",
+    "url": "https://bombochan.vercel.app/"
+  }
+</script>
+  <link rel="preload" as="image" href="/img/fondo-home-barco-pirata.webp" type="image/webp">
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
 
-    <header class="cabecera">
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
-        <a href="/" class="logo">BomboChan</a>
+<body>
+  <a href="#contenido" class="saltar">Saltar al contenido</a>
 
-        <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
-          Menú
-        </button>
+  <header class="cabecera">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+      <a href="/" class="logo">BomboChan</a>
 
-        <nav aria-label="Principal" class="w-full md:w-auto">
-          <ul id="menu-principal" class="hidden md:flex md:gap-2">
-            <li><a href="/anime/" class="enlace-menu">Anime</a></li>
-            <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
-            <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
-          </ul>
-        </nav>
+      <button id="menu-boton" type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
+        Menú
+      </button>
+
+      <nav aria-label="Principal" class="w-full md:w-auto">
+        <ul id="menu-principal" class="hidden md:flex md:gap-2">
+          <li><a href="/anime/" class="enlace-menu">Anime</a></li>
+          <li><a href="/noticias/" class="enlace-menu">Noticias</a></li>
+          <li><a href="/tienda/" class="enlace-menu">Tienda</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
+    <!-- La home no lleva migas de pan: es el nivel 0 -->
+
+    <section class="hero">
+      <h1 class="max-w-3xl">Anime en español: géneros, noticias y tienda</h1>
+      <p class="mt-4 max-w-prose text-lg">
+        BomboChan es una web para quien quiere ver anime y saber más sobre él. Aquí puedes elegir qué ver
+        por género, seguir las noticias del mundillo y encontrar merchandising de tus series favoritas.
+      </p>
+      <p class="mt-6 flex flex-wrap gap-3">
+        <a href="/anime/" class="boton">Explorar anime por géneros</a>
+        <a href="/noticias/" class="boton bg-cielo">Leer las noticias de anime</a>
+      </p>
+    </section>
+
+    <section class="mt-12">
+      <h2>Elige un género de anime</h2>
+      <p class="mt-2 max-w-prose">
+        Si no sabes qué ver, empieza por el género que más te apetezca. Cada página reúne una selección de
+        títulos con su sinopsis y dónde verlos.
+      </p>
+      <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <li class="vineta">
+          <h3><a href="/anime/accion/" class="enlace">Anime de acción</a></h3>
+          <p class="mt-2">Combates, aventuras y protagonistas que no se rinden.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/anime/fantasia/" class="enlace">Anime de fantasía</a></h3>
+          <p class="mt-2">Mundos mágicos, criaturas y viajes fuera de lo común.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/anime/romance/" class="enlace">Anime de romance</a></h3>
+          <p class="mt-2">Historias de amor, de las más tiernas a las más dramáticas.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/anime/misterio/" class="enlace">Anime de misterio</a></h3>
+          <p class="mt-2">Casos por resolver, secretos y giros inesperados.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/anime/comedia/" class="enlace">Anime de comedia</a></h3>
+          <p class="mt-2">Series pensadas para reír y desconectar.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/anime/deportes/" class="enlace">Anime de deportes</a></h3>
+          <p class="mt-2">Equipos, entrenamientos y partidos que se viven al límite.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-12">
+      <h2>Dónde ver anime</h2>
+      <p class="mt-2 max-w-prose">
+        Saber dónde ver anime es lo primero que se busca al descubrir una serie. En la sección
+        <a href="/anime/" class="enlace">anime</a> reunimos los títulos por género y te indicamos las plataformas
+        donde puedes verlos. [PENDIENTE: confirmar plataformas y disponibilidad en España antes de publicar.]
+      </p>
+    </section>
+
+    <section class="mt-12">
+      <h2>Noticias de anime</h2>
+      <p class="mt-2 max-w-prose">
+        Mantente al día de lo que se comenta en el mundo del anime.
+      </p>
+      <ul class="mt-6 grid gap-5 sm:grid-cols-2">
+        <li class="vineta">
+          <h3><a href="/noticias/tendencias/" class="enlace">Animes en tendencia</a></h3>
+          <p class="mt-2">Las series de las que más se habla ahora mismo.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/noticias/daily-update/" class="enlace">Daily update de anime</a></h3>
+          <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-12">
+      <h2>Tienda de anime</h2>
+      <p class="mt-2 max-w-prose">
+        ¿Quieres llevarte tu serie favorita a casa? En la <a href="/tienda/" class="enlace">tienda de anime</a>
+        encontrarás merchandising organizado por categorías.
+      </p>
+      <ul class="mt-6 grid gap-5 sm:grid-cols-3">
+        <li class="vineta">
+          <h3><a href="/tienda/figuras/" class="enlace">Figuras de anime</a></h3>
+          <p class="mt-2">Para coleccionar o decorar tu estantería.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/tienda/posters/" class="enlace">Pósters de anime</a></h3>
+          <p class="mt-2">Ilustraciones para darle vida a tus paredes.</p>
+        </li>
+        <li class="vineta">
+          <h3><a href="/tienda/ropa/" class="enlace">Ropa de anime</a></h3>
+          <p class="mt-2">Prendas inspiradas en tus series favoritas.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
+      <div>
+        <p class="pie-titulo">BomboChan</p>
+        <p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p>
       </div>
-    </header>
 
-    <main id="contenido" class="mx-auto max-w-6xl px-4 py-6">
-      <!-- La home no lleva migas de pan: es el nivel 0 -->
-
-      <section class="hero">
-        <h1 class="max-w-3xl">Anime en español: géneros, noticias y tienda</h1>
-        <p class="mt-4 max-w-prose text-lg">
-          BomboChan es una web para quien quiere ver anime y saber más sobre él. Aquí puedes elegir qué ver
-          por género, seguir las noticias del mundillo y encontrar merchandising de tus series favoritas.
-        </p>
-        <p class="mt-6 flex flex-wrap gap-3">
-          <a href="/anime/" class="boton">Explorar anime por géneros</a>
-          <a href="/noticias/" class="boton bg-cielo">Leer las noticias de anime</a>
-        </p>
-      </section>
-
-      <section class="mt-12">
-        <h2>Elige un género de anime</h2>
-        <p class="mt-2 max-w-prose">
-          Si no sabes qué ver, empieza por el género que más te apetezca. Cada página reúne una selección de
-          títulos con su sinopsis y dónde verlos.
-        </p>
-        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <li class="vineta">
-            <h3><a href="/anime/accion/" class="enlace">Anime de acción</a></h3>
-            <p class="mt-2">Combates, aventuras y protagonistas que no se rinden.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/anime/fantasia/" class="enlace">Anime de fantasía</a></h3>
-            <p class="mt-2">Mundos mágicos, criaturas y viajes fuera de lo común.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/anime/romance/" class="enlace">Anime de romance</a></h3>
-            <p class="mt-2">Historias de amor, de las más tiernas a las más dramáticas.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/anime/misterio/" class="enlace">Anime de misterio</a></h3>
-            <p class="mt-2">Casos por resolver, secretos y giros inesperados.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/anime/comedia/" class="enlace">Anime de comedia</a></h3>
-            <p class="mt-2">Series pensadas para reír y desconectar.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/anime/deportes/" class="enlace">Anime de deportes</a></h3>
-            <p class="mt-2">Equipos, entrenamientos y partidos que se viven al límite.</p>
-          </li>
+      <nav aria-label="Secciones del sitio">
+        <p class="pie-titulo">Secciones</p>
+        <ul class="space-y-1">
+          <li><a href="/anime/">Anime</a></li>
+          <li><a href="/noticias/">Noticias</a></li>
+          <li><a href="/tienda/">Tienda</a></li>
         </ul>
-      </section>
+      </nav>
 
-      <section class="mt-12">
-        <h2>Dónde ver anime</h2>
-        <p class="mt-2 max-w-prose">
-          Saber dónde ver anime es lo primero que se busca al descubrir una serie. En la sección
-          <a href="/anime/" class="enlace">anime</a> reunimos los títulos por género y te indicamos las plataformas
-          donde puedes verlos. [PENDIENTE: confirmar plataformas y disponibilidad en España antes de publicar.]
-        </p>
-      </section>
+    </div>
+    <p class="border-t border-papel/20 px-4 py-4 text-center text-sm">© 2026 BomboChan. Todos los derechos reservados.
+    </p>
+  </footer>
+</body>
 
-      <section class="mt-12">
-        <h2>Noticias de anime</h2>
-        <p class="mt-2 max-w-prose">
-          Mantente al día de lo que se comenta en el mundo del anime.
-        </p>
-        <ul class="mt-6 grid gap-5 sm:grid-cols-2">
-          <li class="vineta">
-            <h3><a href="/noticias/tendencias/" class="enlace">Animes en tendencia</a></h3>
-            <p class="mt-2">Las series de las que más se habla ahora mismo.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/noticias/daily-update/" class="enlace">Daily update de anime</a></h3>
-            <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="mt-12">
-        <h2>Tienda de anime</h2>
-        <p class="mt-2 max-w-prose">
-          ¿Quieres llevarte tu serie favorita a casa? En la <a href="/tienda/" class="enlace">tienda de anime</a>
-          encontrarás merchandising organizado por categorías.
-        </p>
-        <ul class="mt-6 grid gap-5 sm:grid-cols-3">
-          <li class="vineta">
-            <h3><a href="/tienda/figuras/" class="enlace">Figuras de anime</a></h3>
-            <p class="mt-2">Para coleccionar o decorar tu estantería.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/tienda/posters/" class="enlace">Pósters de anime</a></h3>
-            <p class="mt-2">Ilustraciones para darle vida a tus paredes.</p>
-          </li>
-          <li class="vineta">
-            <h3><a href="/tienda/ropa/" class="enlace">Ropa de anime</a></h3>
-            <p class="mt-2">Prendas inspiradas en tus series favoritas.</p>
-          </li>
-        </ul>
-      </section>
-    </main>
-
-    <footer class="pie">
-      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-3">
-        <div>
-          <p class="pie-titulo">BomboChan</p>
-          <p>Tu guía de anime en español: dónde verlo, qué se estrena y dónde comprar su merchandising.</p>
-        </div>
-
-        <nav aria-label="Secciones del sitio">
-          <p class="pie-titulo">Secciones</p>
-          <ul class="space-y-1">
-            <li><a href="/anime/">Anime</a></li>
-            <li><a href="/noticias/">Noticias</a></li>
-            <li><a href="/tienda/">Tienda</a></li>
-          </ul>
-        </nav>
-
-      </div>
-      <p class="border-t border-papel/20 px-4 py-4 text-center text-sm">© 2026 BomboChan. Todos los derechos reservados.</p>
-    </footer>
-  </body>
 </html>
