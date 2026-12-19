@@ -64,140 +64,180 @@
           van primero.
         </p>
         <!--
-          ACTUALIZAR: para añadir una noticia, copia una tarjeta (<li>…</li>) al principio de la lista, cambia la
-          etiqueta, la fecha, el titular y el resumen (con tus palabras) y enlaza a la fuente.
-          Si tienes una imagen con derechos de uso, ponla dentro del <article>, antes de la etiqueta:
-          <img src="/img/nombre-descriptivo.webp" alt="Descripción" width="800" height="450" loading="lazy" class="mb-4 h-auto w-full rounded-lg">
+          ACTUALIZAR: para añadir una noticia, copia una tarjeta (<li>…</li>) al principio de la lista y cambia
+          etiqueta, fecha, titular, resumen (con tus palabras), enlace a la fuente y la imagen
+          (public/img/nombre-descriptivo.webp, 1200 × 675 px). Solo la primera tarjeta lleva fetchpriority="high";
+          las demás llevan loading="lazy". El enlace de la tarjeta (.enlace-tarjeta) hace clicable toda la tarjeta.
         -->
         <ul class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           <li class="lg:col-span-3">
-            <article class="vineta h-full border-t-8 border-t-bombo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold">Manga a anime</span>
-                <time datetime="2026-12-17">17 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3 lg:text-3xl">Star Tripper, el manga de Sakana Sakatsuki, tendrá anime en 2027</h3>
-              <p class="mt-2 max-w-3xl lg:text-lg">El manga Star Tripper, obra de Sakana Sakatsuki, va a ser adaptado al anime. Ya se han publicado una imagen teaser y un tráiler.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/star-tripper-manga-gets-anime-in-2027/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-bombo lg:min-h-[28rem]">
+              <img src="/img/star-tripper-anime-2027.webp" alt="Imagen promocional de Star Tripper" width="1200" height="675" fetchpriority="high" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Manga a anime</span>
+                  <time datetime="2026-12-17" class="rounded-full bg-tinta/80 px-2.5 py-0.5">17 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3 lg:text-3xl">Star Tripper, el manga de Sakana Sakatsuki, tendrá anime en 2027</h3>
+                <p class="mt-2 max-w-3xl lg:text-lg">El manga Star Tripper, obra de Sakana Sakatsuki, va a ser adaptado al anime. Ya se han publicado una imagen teaser y un tráiler.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/star-tripper-manga-gets-anime-in-2027/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-sol">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold">Segunda temporada</span>
-                <time datetime="2026-12-17">17 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">The Wrong Way to Use Healing Magic estrenará su segunda temporada en julio de 2027</h3>
-              <p class="mt-2">La segunda temporada, anunciada con anterioridad, ha presentado una imagen teaser y un tráiler, y ya tiene fecha de estreno: julio de 2027.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/the-wrong-way-to-use-healing-magic-season-2/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-sol">
+              <img src="/img/the-wrong-way-to-use-healing-magic-temporada-2.webp" alt="Imagen promocional de The Wrong Way to Use Healing Magic" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold text-tinta">Segunda temporada</span>
+                  <time datetime="2026-12-17" class="rounded-full bg-tinta/80 px-2.5 py-0.5">17 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">The Wrong Way to Use Healing Magic estrenará su segunda temporada en julio de 2027</h3>
+                <p class="mt-2">La segunda temporada, anunciada con anterioridad, ha presentado una imagen teaser y un tráiler, y ya tiene fecha de estreno: julio de 2027.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/the-wrong-way-to-use-healing-magic-season-2/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-cielo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold">Secuela</span>
-                <time datetime="2026-12-17">17 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">La secuela de anime de MyGO y Ave Mujica enseña su tráiler principal</h3>
-              <p class="mt-2">Se han dado a conocer el tráiler principal, la ilustración principal (key visual) y las canciones temáticas de la próxima secuela de anime de MyGO y Ave Mujica.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-cielo">
+              <img src="/img/mygo-ave-mujica-secuela-anime.webp" alt="Imagen promocional de MyGO y Ave Mujica" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold text-tinta">Secuela</span>
+                  <time datetime="2026-12-17" class="rounded-full bg-tinta/80 px-2.5 py-0.5">17 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">La secuela de anime de MyGO y Ave Mujica enseña su tráiler principal</h3>
+                <p class="mt-2">Se han dado a conocer el tráiler principal, la ilustración principal (key visual) y las canciones temáticas de la próxima secuela de anime de MyGO y Ave Mujica.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-bombo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold">Película</span>
-                <time datetime="2026-12-17">17 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">Makoto Shinkai presenta su nueva película: Window between us</h3>
-              <p class="mt-2">El director Makoto Shinkai ha desvelado este jueves su último largometraje, titulado Window between us, en una conferencia de prensa de anuncio de producción.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/makoto-shinkai-reveals-new-movie-window-between-us-in/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-bombo">
+              <img src="/img/makoto-shinkai-window-between-us.webp" alt="Imagen promocional de Window between us, la nueva película de Makoto Shinkai" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Película</span>
+                  <time datetime="2026-12-17" class="rounded-full bg-tinta/80 px-2.5 py-0.5">17 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">Makoto Shinkai presenta su nueva película: Window between us</h3>
+                <p class="mt-2">El director Makoto Shinkai ha desvelado este jueves su último largometraje, titulado Window between us, en una conferencia de prensa de anuncio de producción.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/makoto-shinkai-reveals-new-movie-window-between-us-in/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-sol">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold">Película</span>
-                <time datetime="2026-12-17">17 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">ghost – end of night, de Shingo Natsume y MADHOUSE, muestra nuevas imágenes</h3>
-              <p class="mt-2">La película original dirigida por Shingo Natsume y animada por MADHOUSE ha publicado nuevas imágenes antes de su estreno en Japón, el 11 de febrero de 2027. GKIDS tiene los derechos de distribución en Norteamérica.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/shingo-natsume-and-madhouses-original-anime-movie-ghost-end-of-night-reveals-new-preview-images/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-sol">
+              <img src="/img/ghost-end-of-night-pelicula-madhouse.webp" alt="Imagen promocional de ghost – end of night" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold text-tinta">Película</span>
+                  <time datetime="2026-12-17" class="rounded-full bg-tinta/80 px-2.5 py-0.5">17 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">ghost – end of night, de Shingo Natsume y MADHOUSE, muestra nuevas imágenes</h3>
+                <p class="mt-2">La película original dirigida por Shingo Natsume y animada por MADHOUSE ha publicado nuevas imágenes antes de su estreno en Japón, el 11 de febrero de 2027. GKIDS tiene los derechos de distribución en Norteamérica.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/shingo-natsume-and-madhouses-original-anime-movie-ghost-end-of-night-reveals-new-preview-images/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-cielo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold">Exposición</span>
-                <time datetime="2026-12-16">16 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">Cypic celebra su décimo aniversario con una exposición especial</h3>
-              <p class="mt-2">El estudio de animación Cypic (antes CygamesPictures) ha anunciado una exposición por su décimo aniversario, con series como Kagurabachi, The Summer Hikaru Died y Umamusume, entre otras.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/cypic-announces-10th-anniversary-exhibition-featuring-kagurabachi-the-summer-hikaru-died-umamusume-and-more/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-cielo">
+              <img src="/img/cypic-exposicion-decimo-aniversario.webp" alt="Imagen de la exposición por el décimo aniversario de Cypic" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold text-tinta">Exposición</span>
+                  <time datetime="2026-12-16" class="rounded-full bg-tinta/80 px-2.5 py-0.5">16 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">Cypic celebra su décimo aniversario con una exposición especial</h3>
+                <p class="mt-2">El estudio de animación Cypic (antes CygamesPictures) ha anunciado una exposición por su décimo aniversario, con series como Kagurabachi, The Summer Hikaru Died y Umamusume, entre otras.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/cypic-announces-10th-anniversary-exhibition-featuring-kagurabachi-the-summer-hikaru-died-umamusume-and-more/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-bombo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold">Estreno en cines</span>
-                <time datetime="2026-12-16">16 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">Code Geass Star Chaser Aspal: nuevo tráiler, siete voces más y estreno el 5 de marzo</h3>
-              <p class="mt-2">La nueva entrega de Code Geass ha publicado un tráiler y siete nuevos miembros de su reparto de voces, junto con el calendario de su estreno en cines, en cuatro partes. Se estrena el 5 de marzo.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/code-geass-star-chaser-aspal-reveals-new-trailer-seven-additional-cast-members-and-march-5-premiere/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-bombo">
+              <img src="/img/code-geass-star-chaser-aspal.webp" alt="Imagen promocional de Code Geass Star Chaser Aspal" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Estreno en cines</span>
+                  <time datetime="2026-12-16" class="rounded-full bg-tinta/80 px-2.5 py-0.5">16 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">Code Geass Star Chaser Aspal: nuevo tráiler, siete voces más y estreno el 5 de marzo</h3>
+                <p class="mt-2">La nueva entrega de Code Geass ha publicado un tráiler y siete nuevos miembros de su reparto de voces, junto con el calendario de su estreno en cines, en cuatro partes. Se estrena el 5 de marzo.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/code-geass-star-chaser-aspal-reveals-new-trailer-seven-additional-cast-members-and-march-5-premiere/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-sol">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold">Imagen nueva</span>
-                <time datetime="2026-12-16">16 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">My Hero Academia: Vigilantes muestra una nueva imagen del arco «Aizawa School Days»</h3>
-              <p class="mt-2">La serie ha presentado una imagen alternativa de su arco «Aizawa School Days», en la que aparecen Eraser Head y Present Mic, entre otros personajes.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/my-hero-academia-vigilantes-reveals-new-aizawa-school-days-arc-alternative-visual-mirroring-his-past/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-sol">
+              <img src="/img/my-hero-academia-vigilantes-aizawa.webp" alt="Imagen promocional de My Hero Academia: Vigilantes" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold text-tinta">Imagen nueva</span>
+                  <time datetime="2026-12-16" class="rounded-full bg-tinta/80 px-2.5 py-0.5">16 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">My Hero Academia: Vigilantes muestra una nueva imagen del arco «Aizawa School Days»</h3>
+                <p class="mt-2">La serie ha presentado una imagen alternativa de su arco «Aizawa School Days», en la que aparecen Eraser Head y Present Mic, entre otros personajes.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/my-hero-academia-vigilantes-reveals-new-aizawa-school-days-arc-alternative-visual-mirroring-his-past/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-cielo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold">Anuncio</span>
-                <time datetime="2026-12-16">16 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">La nueva película de Makoto Shinkai se presentará el 17 de diciembre</h3>
-              <p class="mt-2">La película en la que trabaja Makoto Shinkai se dará a conocer oficialmente el 17 de diciembre de 2026, en una conferencia de prensa de anuncio de producción.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/makoto-shinkais-new-anime-movie-to-be-revealed-on-december-17/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-cielo">
+              <img src="/img/makoto-shinkai-window-between-us.webp" alt="Imagen promocional de la nueva película de Makoto Shinkai" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold text-tinta">Anuncio</span>
+                  <time datetime="2026-12-16" class="rounded-full bg-tinta/80 px-2.5 py-0.5">16 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">La nueva película de Makoto Shinkai se presentará el 17 de diciembre</h3>
+                <p class="mt-2">La película en la que trabaja Makoto Shinkai se dará a conocer oficialmente el 17 de diciembre de 2026, en una conferencia de prensa de anuncio de producción.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/makoto-shinkais-new-anime-movie-to-be-revealed-on-december-17/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
           <li>
-            <article class="vineta h-full border-t-8 border-t-bombo">
-              <p class="flex flex-wrap items-center gap-3 text-sm">
-                <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold">Merchandising</span>
-                <time datetime="2026-12-16">16 de diciembre de 2026</time>
-              </p>
-              <h3 class="mt-3">Cowboy Bebop tendrá una colección oficial de perfumes</h3>
-              <p class="mt-2">La casa de perfumes independiente Tulpa Club, de Londres, ha anunciado una colaboración oficial con Cowboy Bebop: una colección de fragancias inspiradas en sus episodios, que empieza con Jupiter Jazz.</p>
-              <p class="mt-4">
-                <a href="https://animecorner.me/cowboy-bebop-gets-official-tulpa-club-fragrance-collection-inspired-by-its-episodes-starting-with-jupiter-jazz/" class="enlace" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
-              </p>
+            <article class="noticia group border-t-bombo">
+              <img src="/img/cowboy-bebop-perfumes-tulpa-club.webp" alt="Imagen promocional de la colección de perfumes de Cowboy Bebop" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Merchandising</span>
+                  <time datetime="2026-12-16" class="rounded-full bg-tinta/80 px-2.5 py-0.5">16 de diciembre de 2026</time>
+                </p>
+                <h3 class="mt-3">Cowboy Bebop tendrá una colección oficial de perfumes</h3>
+                <p class="mt-2">La casa de perfumes independiente Tulpa Club, de Londres, ha anunciado una colaboración oficial con Cowboy Bebop: una colección de fragancias inspiradas en sus episodios, que empieza con Jupiter Jazz.</p>
+                <p class="mt-4">
+                  <a href="https://animecorner.me/cowboy-bebop-gets-official-tulpa-club-fragrance-collection-inspired-by-its-episodes-starting-with-jupiter-jazz/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Leer la noticia original en Anime Corner<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
             </article>
           </li>
         </ul>
@@ -207,7 +247,7 @@
         <h2>Actualidad anime: de dónde salen estas noticias</h2>
         <p class="mt-2 max-w-prose">
           La actualidad anime que ves aquí son resúmenes propios de noticias publicadas por Anime Corner, un medio
-          dedicado al anime. Cada tarjeta enlaza a la noticia original, que es donde está el detalle completo.
+          dedicado al anime. Cada tarjeta enlaza a la noticia original, que es donde está el detalle completo. Las imágenes pertenecen a sus respectivos titulares y se usan con fines informativos.
           También puedes ver qué series se comentan más en
           <a href="/noticias/tendencias/" class="enlace">animes en tendencia</a> o volver a
           <a href="/noticias/" class="enlace">nuevos animes, estrenos y novedades</a>.

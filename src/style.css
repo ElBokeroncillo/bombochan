@@ -237,3 +237,29 @@
     @apply text-sm leading-relaxed;
   }
 }
+
+
+/* ---------- 5. Noticias: tarjetas con imagen y enlace en toda la tarjeta ---------- */
+@layer components {
+  /* Tarjeta de noticia: imagen detrás (<img>), capa oscura y texto claro. Toda la tarjeta es clicable. */
+  .noticia {
+    @apply relative isolate flex min-h-96 flex-col justify-end overflow-hidden rounded-xl border-2 border-t-8
+           border-tinta bg-tinta text-white shadow-panel
+           motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1;
+  }
+  .noticia:has(a:focus-visible) {
+    @apply outline-3 outline-offset-4 outline-bombo;
+  }
+
+  /* Enlace de la tarjeta: su ::after cubre toda la tarjeta (la tarjeta es .relative) */
+  .enlace-tarjeta {
+    @apply font-bold underline decoration-2 underline-offset-2
+           after:absolute after:inset-0 after:z-10
+           group-hover:bg-bombo group-hover:text-tinta;
+  }
+
+  /* Menú: sección activa en las páginas hijas (aria-current="true") */
+  .enlace-menu[aria-current="true"] {
+    @apply border-tinta bg-sol;
+  }
+}
