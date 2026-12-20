@@ -238,7 +238,6 @@
   }
 }
 
-
 /* ---------- 5. Noticias: tarjetas con imagen y enlace en toda la tarjeta ---------- */
 @layer components {
   /* Tarjeta de noticia: imagen detrás (<img>), capa oscura y texto claro. Toda la tarjeta es clicable. */
@@ -261,5 +260,23 @@
   /* Menú: sección activa en las páginas hijas (aria-current="true") */
   .enlace-menu[aria-current="true"] {
     @apply border-tinta bg-sol;
+  }
+}
+
+/* ---------- 6. Noticias: portada con imagen y filtros ---------- */
+@layer components {
+  /* Portada de una página: imagen <img> detrás (decorativa), capa oscura y texto claro */
+  .portada {
+    @apply relative isolate flex min-h-80 flex-col justify-end overflow-hidden rounded-xl border-2 border-tinta
+           bg-tinta p-6 text-white shadow-panel md:min-h-[26rem] md:p-10;
+  }
+
+  /* Botón de filtro (alterna entre activo e inactivo con aria-pressed) */
+  .chip-filtro {
+    @apply cursor-pointer rounded-full border-2 border-tinta bg-white px-4 py-2 text-sm font-extrabold
+           shadow-[2px_2px_0_0_var(--color-tinta)] hover:bg-cielo;
+  }
+  .chip-filtro[aria-pressed="true"] {
+    @apply bg-sol;
   }
 }

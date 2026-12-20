@@ -16,6 +16,7 @@
     <!-- /Open Graph -->
     <link rel="stylesheet" href="/src/style.css">
     <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/filtros.js"></script>
   </head>
 
   <body>
@@ -47,100 +48,154 @@
         </ol>
       </nav>
 
-      <section class="vineta bg-cielo">
-        <h1>Nuevos animes: estrenos y novedades</h1>
-        <p class="mt-4 max-w-prose text-lg">
-          Aquí reunimos los nuevos animes para que no se te escape ninguno: qué se estrena, de qué va y dónde
-          puedes verlo. Si buscas animes nuevos para tu próxima maratón, empieza por esta página.
-        </p>
+      <section class="portada">
+        <!-- Imagen decorativa (alt vacío): se puede sustituir por otra de 1600 × 700 px con el mismo nombre -->
+        <img src="/img/noticias-portada-estrenos.webp" alt="" width="1600" height="700" fetchpriority="high" class="absolute inset-0 -z-20 h-full w-full object-cover">
+        <div class="absolute inset-0 -z-10 bg-tinta/70 md:bg-transparent md:bg-linear-to-r md:from-tinta/95 md:via-tinta/70 md:to-tinta/10" aria-hidden="true"></div>
+        <div class="max-w-2xl">
+          <h1>Nuevos animes: estrenos y novedades</h1>
+          <p class="mt-4 text-lg">
+            Aquí reunimos los nuevos animes para que no se te escape ninguno: qué se estrena, de qué va y dónde
+            puedes verlo. Si buscas animes nuevos para tu próxima maratón, empieza por esta página.
+          </p>
+          <p class="mt-6 flex flex-wrap gap-3">
+            <a href="#estrenos" class="boton">Ver los estrenos de invierno 2027</a>
+            <a href="/anime/" class="boton bg-cielo">Explorar anime por géneros</a>
+          </p>
+        </div>
       </section>
 
-      <section class="mt-12">
-        <h2>Selección de animes por género</h2>
+      <section class="mt-12" id="estrenos">
+        <h2>Estrenos de anime en invierno 2027</h2>
         <p class="mt-2 max-w-prose">
-          Estos son los 50 títulos que hemos reunido hasta ahora, de series clásicas a otras más recientes,
-          agrupados por género.
+          Estos son algunos de los nuevos animes que llegan entre enero y febrero de 2027. Las fechas son las de
+          estreno en Japón, salvo que se diga otra cosa, y pueden cambiar. Datos consultados el
+          <time datetime="2026-12-20">20 de diciembre de 2026</time> en las fuentes enlazadas en cada tarjeta.
+        </p>
+        <p class="mt-2 max-w-prose">
+          Dos de ellos ya están en nuestra selección: One Piece, en el
+          <a href="/anime/accion/" class="enlace">anime de acción</a>, y One Punch Man, en el
+          <a href="/anime/comedia/" class="enlace">anime de comedia</a>.
         </p>
         <ul class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          <li class="vineta">
-            <h3>Acción <span class="font-cuerpo text-base font-normal">(13 animes)</span></h3>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>Attack on Titan</li>
-              <li>Demon Slayer</li>
-              <li>Jujutsu Kaisen</li>
-              <li>Dragon Ball Z</li>
-              <li>My Hero Academia</li>
-              <li>Bleach</li>
-              <li>Tokyo Ghoul</li>
-              <li>Chainsaw Man</li>
-              <li>Naruto</li>
-              <li>Naruto Shippuden</li>
-              <li>Hunter x Hunter</li>
-              <li>One Piece</li>
-              <li>JoJo's Bizarre Adventure</li>
-            </ul>
+          <li class="lg:col-span-3">
+            <article class="noticia group border-t-bombo lg:min-h-[28rem]">
+              <img src="/img/the-one-piece-netflix-wit-studio.webp" alt="Imagen promocional de The One Piece, el remake de WIT Studio para Netflix" width="1200" height="675" fetchpriority="high" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Remake</span>
+                  <time datetime="2027-02-04" class="rounded-full bg-tinta/80 px-2.5 py-0.5">4 de febrero de 2027</time>
+                </p>
+                <h3 class="mt-3 lg:text-3xl">The One Piece, el remake de WIT Studio, llegará a Netflix el 4 de febrero</h3>
+                <p class="mt-2 max-w-3xl lg:text-lg">La nueva versión del anime de One Piece se estrena en todo el mundo en Netflix. Cuenta la historia otra vez desde el primer capítulo del manga, con la saga de East Blue, y la primera temporada tiene siete episodios que se publican a la vez.</p>
+                <p class="mt-4">
+                  <a href="https://www.anitrendz.com/news/2026/12/02/the-one-piece-reveals-february-4-2027-debut-main-trailer" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en AniTrendz<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3>Fantasía <span class="font-cuerpo text-base font-normal">(11 animes)</span></h3>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>Sword Art Online</li>
-              <li>Fullmetal Alchemist: Brotherhood</li>
-              <li>Re:Zero</li>
-              <li>Solo Leveling</li>
-              <li>That Time I Got Reincarnated as a Slime</li>
-              <li>No Game No Life</li>
-              <li>Frieren</li>
-              <li>Sailor Moon</li>
-              <li>Pokémon</li>
-              <li>Fairy Tail</li>
-              <li>Inuyasha</li>
-            </ul>
+          <li>
+            <article class="noticia group border-t-sol">
+              <img src="/img/shangri-la-frontier-temporada-3.webp" alt="Imagen promocional de Shangri-La Frontier" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold text-tinta">Temporada 3</span>
+                  <time datetime="2027-01-10" class="rounded-full bg-tinta/80 px-2.5 py-0.5">10 de enero de 2027</time>
+                </p>
+                <h3 class="mt-3">Shangri-La Frontier vuelve el 10 de enero con su tercera temporada</h3>
+                <p class="mt-2">El estudio C2C anima de nuevo la serie, que se estrena en Japón el 10 de enero y se podrá ver en Crunchyroll.</p>
+                <p class="mt-4">
+                  <a href="https://furansujapon.com/en/winter-2027-anime/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en Furansu Japon<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3>Romance <span class="font-cuerpo text-base font-normal">(6 animes)</span></h3>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>Your Lie in April</li>
-              <li>Toradora!</li>
-              <li>Your Name</li>
-              <li>A Silent Voice</li>
-              <li>Horimiya</li>
-              <li>Fruits Basket</li>
-            </ul>
+          <li>
+            <article class="noticia group border-t-cielo">
+              <img src="/img/mashle-temporada-3.webp" alt="Imagen promocional de Mashle: Magic and Muscles" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold text-tinta">Temporada 3</span>
+                  <time datetime="2027-01-09" class="rounded-full bg-tinta/80 px-2.5 py-0.5">9 de enero de 2027</time>
+                </p>
+                <h3 class="mt-3">Mashle estrena su tercera temporada el 9 de enero</h3>
+                <p class="mt-2">Mashle: Magic and Muscles vuelve con A-1 Pictures en la animación, el arco del examen final y emisión en Crunchyroll.</p>
+                <p class="mt-4">
+                  <a href="https://fandomfans.com/anime/winter-2027-anime-season-release-dates-for-every-big-show/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en Fandom Fans<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3>Misterio <span class="font-cuerpo text-base font-normal">(8 animes)</span></h3>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>Death Note</li>
-              <li>Steins;Gate</li>
-              <li>Erased</li>
-              <li>Code Geass</li>
-              <li>The Promised Neverland</li>
-              <li>Psycho-Pass</li>
-              <li>Detective Conan</li>
-              <li>The Apothecary Diaries</li>
-            </ul>
+          <li>
+            <article class="noticia group border-t-bombo">
+              <img src="/img/one-punch-man-temporada-3-parte-2.webp" alt="Imagen promocional de One-Punch Man" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Temporada 3 · parte 2</span>
+                  <time datetime="2027-01-09" class="rounded-full bg-tinta/80 px-2.5 py-0.5">9 de enero de 2027</time>
+                </p>
+                <h3 class="mt-3">One-Punch Man vuelve el 9 de enero con la segunda parte de su tercera temporada</h3>
+                <p class="mt-2">J.C.Staff sigue al frente de la animación. La fecha es la de estreno en Japón y la plataforma de emisión aún está por confirmar.</p>
+                <p class="mt-4">
+                  <a href="https://www.legit.ng/entertainment/tv-shows/1746295-anime-2027-releases-feature-huge-premieres-sequels-release-dates-watch-them/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en Legit.ng<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3>Comedia <span class="font-cuerpo text-base font-normal">(6 animes)</span></h3>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>Spy x Family</li>
-              <li>One Punch Man</li>
-              <li>Mob Psycho 100</li>
-              <li>Kaguya-sama: Love Is War</li>
-              <li>The Disastrous Life of Saiki K.</li>
-              <li>Gintama</li>
-            </ul>
+          <li>
+            <article class="noticia group border-t-sol">
+              <img src="/img/sakamoto-days-temporada-2.webp" alt="Imagen promocional de Sakamoto Days" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-sol px-3 py-0.5 font-bold text-tinta">Temporada 2</span>
+                  <time datetime="2027-01-18" class="rounded-full bg-tinta/80 px-2.5 py-0.5">18 de enero de 2027</time>
+                </p>
+                <h3 class="mt-3">Sakamoto Days regresa el 18 de enero con su segunda temporada</h3>
+                <p class="mt-2">La serie vuelve con TMS Entertainment como estudio y se podrá ver en Netflix.</p>
+                <p class="mt-4">
+                  <a href="https://furansujapon.com/en/winter-2027-anime/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en Furansu Japon<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3>Deportes <span class="font-cuerpo text-base font-normal">(6 animes)</span></h3>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>Haikyuu!!</li>
-              <li>Blue Lock</li>
-              <li>Slam Dunk</li>
-              <li>Kuroko no Basket</li>
-              <li>Captain Tsubasa</li>
-              <li>Hajime no Ippo</li>
-            </ul>
+          <li>
+            <article class="noticia group border-t-cielo">
+              <img src="/img/the-guy-she-was-interested-in-estreno.webp" alt="Imagen promocional de The Guy She Was Interested In Wasn’t a Guy at All" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-cielo px-3 py-0.5 font-bold text-tinta">Serie nueva</span>
+                  <time datetime="2027-01-08" class="rounded-full bg-tinta/80 px-2.5 py-0.5">8 de enero de 2027</time>
+                </p>
+                <h3 class="mt-3">The Guy She Was Interested In Wasn’t a Guy at All, uno de los estrenos nuevos más esperados</h3>
+                <p class="mt-2">Llega a Crunchyroll el 8 de enero con animación de CloverWorks y está entre los estrenos nuevos que más expectación generan de esta temporada.</p>
+                <p class="mt-4">
+                  <a href="https://fandomfans.com/anime/winter-2027-anime-season-release-dates-for-every-big-show/" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en Fandom Fans<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="noticia group border-t-bombo">
+              <img src="/img/sekiro-no-defeat-anime.webp" alt="Imagen promocional de Sekiro: No Defeat" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3 text-sm">
+                  <span class="rounded-full border-2 border-tinta bg-bombo px-3 py-0.5 font-bold text-tinta">Serie nueva</span>
+                  <time datetime="2027-01" class="rounded-full bg-tinta/80 px-2.5 py-0.5">enero de 2027</time>
+                </p>
+                <h3 class="mt-3">Sekiro: No Defeat, en la lista de estrenos de invierno de Crunchyroll</h3>
+                <p class="mt-2">Crunchyroll la incluye entre los nuevos estrenos de la temporada, prevista para enero de 2027. Todavía no se ha confirmado el día exacto.</p>
+                <p class="mt-4">
+                  <a href="https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll" class="enlace-tarjeta" target="_blank" rel="noopener noreferrer">Más información en Crunchyroll<span class="sr-only"> (se abre en otra pestaña)</span></a>
+                </p>
+              </div>
+            </article>
           </li>
         </ul>
       </section>
@@ -153,28 +208,28 @@
           <a href="/anime/" class="enlace">todo el anime por géneros</a>.
         </p>
         <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <li class="vineta">
-            <h3><a href="/anime/accion/" class="enlace">Anime de acción</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/accion/" class="enlace-tarjeta">Anime de acción</a></h3>
             <p class="mt-2">Si buscas combates y aventuras, empieza por aquí.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/fantasia/" class="enlace">Anime de fantasía</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/fantasia/" class="enlace-tarjeta">Anime de fantasía</a></h3>
             <p class="mt-2">Para quien disfruta de la magia y los mundos imaginarios.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/romance/" class="enlace">Anime de romance</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/romance/" class="enlace-tarjeta">Anime de romance</a></h3>
             <p class="mt-2">Historias de amor para todos los gustos.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/misterio/" class="enlace">Anime de misterio</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/misterio/" class="enlace-tarjeta">Anime de misterio</a></h3>
             <p class="mt-2">Series con enigmas, secretos y giros inesperados.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/comedia/" class="enlace">Anime de comedia</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/comedia/" class="enlace-tarjeta">Anime de comedia</a></h3>
             <p class="mt-2">Ideal para desconectar y echarse unas risas.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/deportes/" class="enlace">Anime de deportes</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/deportes/" class="enlace-tarjeta">Anime de deportes</a></h3>
             <p class="mt-2">Equipos, retos y partidos para los más competitivos.</p>
           </li>
         </ul>
@@ -197,6 +252,18 @@
             <p class="mt-2">Antes de empezar, mira en qué plataforma está disponible.</p>
           </li>
         </ul>
+
+        <!-- Solo se muestra si hay JavaScript (lo activa src/filtros.js) -->
+        <div id="sorpresa" class="vineta mt-5 flex flex-col gap-4 bg-sol md:flex-row md:items-center md:justify-between" hidden>
+          <div>
+            <h3>¿Sin ideas? Que decida el azar</h3>
+            <p class="mt-1">Pulsa el botón y te proponemos un anime de nuestra selección.</p>
+          </div>
+          <div class="md:text-right">
+            <button id="sorpresa-boton" type="button" class="boton cursor-pointer bg-white">Sorpréndeme</button>
+            <p id="sorpresa-resultado" class="mt-3 font-bold" aria-live="polite"></p>
+          </div>
+        </div>
       </section>
 
       <section class="mt-12">
@@ -205,13 +272,27 @@
           Además de los estrenos, seguimos las noticias del anime para que sepas qué se comenta en cada momento.
         </p>
         <ul class="mt-6 grid gap-5 sm:grid-cols-2">
-          <li class="vineta">
-            <h3><a href="/noticias/tendencias/" class="enlace">Animes en tendencia</a></h3>
-            <p class="mt-2">Las series de las que más se habla ahora mismo.</p>
+          <li>
+            <article class="noticia group min-h-80 border-t-bombo">
+              <img src="/img/noticias-tendencias-portada.webp" alt="" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <h3>Animes en tendencia</h3>
+                <p class="mt-2">Las series de las que más se habla ahora mismo, con su ranking semanal.</p>
+                <p class="mt-4"><a href="/noticias/tendencias/" class="enlace-tarjeta">Ver los animes en tendencia</a></p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3><a href="/noticias/daily-update/" class="enlace">Daily update de anime</a></h3>
-            <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+          <li>
+            <article class="noticia group min-h-80 border-t-cielo">
+              <img src="/img/noticias-daily-update-portada.webp" alt="" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <h3>Daily update de anime</h3>
+                <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+                <p class="mt-4"><a href="/noticias/daily-update/" class="enlace-tarjeta">Leer el daily update</a></p>
+              </div>
+            </article>
           </li>
         </ul>
       </section>
@@ -224,6 +305,22 @@
           <a href="/anime/" class="enlace">anime por géneros</a> encontrarás la sinopsis de cada título y dónde
           verlo, y seguiremos ampliando la información de cada uno.
         </p>
+
+        <!-- Solo se muestra si hay JavaScript (lo activa src/filtros.js) -->
+        <div id="filtros-genero" class="mt-6" hidden>
+          <p id="filtro-etiqueta" class="mb-2 font-bold">Filtra por género</p>
+          <div role="group" aria-labelledby="filtro-etiqueta" class="flex flex-wrap gap-2">
+            <button type="button" class="chip-filtro" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="chip-filtro" data-filtro="accion" aria-pressed="false">Acción</button>
+      <button type="button" class="chip-filtro" data-filtro="fantasia" aria-pressed="false">Fantasía</button>
+      <button type="button" class="chip-filtro" data-filtro="romance" aria-pressed="false">Romance</button>
+      <button type="button" class="chip-filtro" data-filtro="misterio" aria-pressed="false">Misterio</button>
+      <button type="button" class="chip-filtro" data-filtro="comedia" aria-pressed="false">Comedia</button>
+      <button type="button" class="chip-filtro" data-filtro="deportes" aria-pressed="false">Deportes</button>
+          </div>
+          <p id="filtro-contador" class="mt-3 text-sm" aria-live="polite">Mostrando 50 de 50 animes</p>
+        </div>
+
         <div class="mt-6 overflow-x-auto">
           <table class="w-full border-2 border-tinta bg-white text-left">
             <caption class="bg-tinta p-3 text-left font-bold text-papel">Índice de anime de la A a la Z</caption>
@@ -234,203 +331,203 @@
               </tr>
             </thead>
             <tbody>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="romance">
               <th scope="row" class="p-3 font-normal">A Silent Voice</th>
               <td class="p-3">Romance</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Attack on Titan</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Bleach</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="deportes">
               <th scope="row" class="p-3 font-normal">Blue Lock</th>
               <td class="p-3">Deportes</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="deportes">
               <th scope="row" class="p-3 font-normal">Captain Tsubasa</th>
               <td class="p-3">Deportes</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Chainsaw Man</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">Code Geass</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">Death Note</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Demon Slayer</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">Detective Conan</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Dragon Ball Z</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">Erased</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Fairy Tail</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Frieren</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="romance">
               <th scope="row" class="p-3 font-normal">Fruits Basket</th>
               <td class="p-3">Romance</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Fullmetal Alchemist: Brotherhood</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="comedia">
               <th scope="row" class="p-3 font-normal">Gintama</th>
               <td class="p-3">Comedia</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="deportes">
               <th scope="row" class="p-3 font-normal">Haikyuu!!</th>
               <td class="p-3">Deportes</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="deportes">
               <th scope="row" class="p-3 font-normal">Hajime no Ippo</th>
               <td class="p-3">Deportes</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="romance">
               <th scope="row" class="p-3 font-normal">Horimiya</th>
               <td class="p-3">Romance</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Hunter x Hunter</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Inuyasha</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">JoJo's Bizarre Adventure</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Jujutsu Kaisen</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="comedia">
               <th scope="row" class="p-3 font-normal">Kaguya-sama: Love Is War</th>
               <td class="p-3">Comedia</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="deportes">
               <th scope="row" class="p-3 font-normal">Kuroko no Basket</th>
               <td class="p-3">Deportes</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="comedia">
               <th scope="row" class="p-3 font-normal">Mob Psycho 100</th>
               <td class="p-3">Comedia</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">My Hero Academia</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Naruto</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Naruto Shippuden</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">No Game No Life</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">One Piece</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="comedia">
               <th scope="row" class="p-3 font-normal">One Punch Man</th>
               <td class="p-3">Comedia</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Pokémon</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">Psycho-Pass</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Re:Zero</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Sailor Moon</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="deportes">
               <th scope="row" class="p-3 font-normal">Slam Dunk</th>
               <td class="p-3">Deportes</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Solo Leveling</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="comedia">
               <th scope="row" class="p-3 font-normal">Spy x Family</th>
               <td class="p-3">Comedia</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">Steins;Gate</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">Sword Art Online</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="fantasia">
               <th scope="row" class="p-3 font-normal">That Time I Got Reincarnated as a Slime</th>
               <td class="p-3">Fantasía</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">The Apothecary Diaries</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="comedia">
               <th scope="row" class="p-3 font-normal">The Disastrous Life of Saiki K.</th>
               <td class="p-3">Comedia</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="misterio">
               <th scope="row" class="p-3 font-normal">The Promised Neverland</th>
               <td class="p-3">Misterio</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="accion">
               <th scope="row" class="p-3 font-normal">Tokyo Ghoul</th>
               <td class="p-3">Acción</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="romance">
               <th scope="row" class="p-3 font-normal">Toradora!</th>
               <td class="p-3">Romance</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="romance">
               <th scope="row" class="p-3 font-normal">Your Lie in April</th>
               <td class="p-3">Romance</td>
             </tr>
-            <tr class="border-b border-tinta/20">
+            <tr class="border-b border-tinta/20" data-genero="romance">
               <th scope="row" class="p-3 font-normal">Your Name</th>
               <td class="p-3">Romance</td>
             </tr>
