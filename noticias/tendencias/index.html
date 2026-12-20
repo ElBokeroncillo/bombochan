@@ -16,6 +16,7 @@
     <!-- /Open Graph -->
     <link rel="stylesheet" href="/src/style.css">
     <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/infografia.js"></script>
   </head>
 
   <body>
@@ -48,116 +49,201 @@
         </ol>
       </nav>
 
-      <section class="vineta bg-cielo">
-        <h1>Animes tendencia: las series de las que más se habla</h1>
-        <p class="mt-4 max-w-prose text-lg">
-          ¿Qué anime está de moda? Aquí te contamos cuáles son los animes tendencia, por qué se comentan tanto y
-          cómo seguirles la pista para elegir tu próxima serie.
-        </p>
+      <section class="portada">
+        <!-- Imagen decorativa (alt vacío): se puede sustituir por otra de 1600 × 700 px con el mismo nombre -->
+        <img src="/img/tendencias-portada-ranking.webp" alt="" width="1600" height="700" fetchpriority="high" class="absolute inset-0 -z-20 h-full w-full object-cover">
+        <div class="absolute inset-0 -z-10 bg-tinta/70 md:bg-transparent md:bg-linear-to-r md:from-tinta/95 md:via-tinta/70 md:to-tinta/10" aria-hidden="true"></div>
+        <div class="max-w-2xl">
+          <p class="inline-block rounded-full border-2 border-tinta bg-sol px-3 py-0.5 text-sm font-bold text-tinta">Semana 11 · otoño 2026</p>
+          <h1 class="mt-3">Animes tendencia: las series de las que más se habla</h1>
+          <p class="mt-4 text-lg">
+            ¿Qué anime está de moda? Aquí te contamos cuáles son los animes tendencia, por qué se comentan tanto y
+            cómo seguirles la pista para elegir tu próxima serie.
+          </p>
+          <p class="mt-6 flex flex-wrap gap-3">
+            <a href="#ranking" class="boton">Ver el ranking</a>
+            <a href="/img/top-10-anime-semana-11-otono-2026.webp" class="boton bg-cielo" data-abrir-infografia>Ver la infografía</a>
+          </p>
+        </div>
       </section>
 
-      <section class="mt-12">
+      <section class="mt-12" id="ranking">
         <h2>Animes en tendencia ahora mismo</h2>
         <!-- ACTUALIZAR cada viernes con el ranking nuevo de https://animecorner.me/category/anime-corner/rankings/anime-of-the-week/ -->
         <p class="mt-2 max-w-prose">
-          Este es el top 10 de la semana 10 de la temporada de otoño 2026 (resultados del 4 al 11 de diciembre),
-          según el
-          <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" class="enlace">ranking semanal de Anime Corner</a>,
-          publicado el <time datetime="2026-12-11">11 de diciembre de 2026</time>. Datos consultados el
-          <time datetime="2026-12-12">12 de diciembre de 2026</time>.
-        </p>
-        <p class="mt-2 max-w-prose">
-          Cómo leerlo: son votos de la comunidad de aficionados de esa web, no una medida de audiencia mundial, y
-          solo cuentan los animes que se emiten esta temporada. En esta semana votaron 4067 personas, y el
-          porcentaje es la parte de los votos que recibió cada anime.
+          Este es el top 10 de la semana 11 de la temporada de otoño 2026, según el
+          <a href="https://animecorner.me/fall-2026-anime-rankings-week-11/" class="enlace">ranking semanal de Anime Corner</a>,
+          publicado el <time datetime="2026-12-18">18 de diciembre de 2026</time>. Datos consultados el
+          <time datetime="2026-12-20">20 de diciembre de 2026</time>.
         </p>
 
-        <div class="mt-6 grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_18rem] lg:grid-cols-[minmax(0,1fr)_22rem]">
-          <div class="overflow-x-auto">
-            <table class="w-full border-2 border-tinta bg-white text-left">
-              <caption class="bg-tinta p-3 text-left font-bold text-papel">Top 10 de la semana 10 · otoño 2026</caption>
-              <thead>
-                <tr class="border-b-2 border-tinta bg-sol">
-                  <th scope="col" class="p-3">Puesto</th>
-                  <th scope="col" class="p-3">Anime</th>
-                  <th scope="col" class="p-3">Votos de la semana</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">1</td>
-                  <th scope="row" class="p-3 font-normal">Firefly Wedding</th>
-                  <td class="p-3">9,69&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">2</td>
-                  <th scope="row" class="p-3 font-normal">STEEL BALL RUN JoJo’s Bizarre Adventure 2nd-3rd STAGE</th>
-                  <td class="p-3">9,32&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">3</td>
-                  <th scope="row" class="p-3 font-normal">Even the Student Council Has Its Holes!</th>
-                  <td class="p-3">9,05&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">4</td>
-                  <th scope="row" class="p-3 font-normal">Blue Box Season 2</th>
-                  <td class="p-3">6,59&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">5</td>
-                  <th scope="row" class="p-3 font-normal">The Apothecary Diaries Season 3</th>
-                  <td class="p-3">3,29&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">6</td>
-                  <th scope="row" class="p-3 font-normal">The Ramparts of Ice Season 2</th>
-                  <td class="p-3">2,98&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">7</td>
-                  <th scope="row" class="p-3 font-normal">Black Clover Season 2</th>
-                  <td class="p-3">2,83&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">8</td>
-                  <th scope="row" class="p-3 font-normal">Ranma ½ (2024) Season 3</th>
-                  <td class="p-3">2,70&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">9</td>
-                  <th scope="row" class="p-3 font-normal">Magical Girl Raising Project restart</th>
-                  <td class="p-3">2,46&nbsp;%</td>
-                </tr>
-                <tr class="border-b border-tinta/20">
-                  <td class="p-3 font-bold">10</td>
-                  <th scope="row" class="p-3 font-normal">I’m a Witch Who’s Crush Requested a Love Potion</th>
-                  <td class="p-3">1,60&nbsp;%</td>
-                </tr>
-              </tbody>
-            </table>
+        <ol class="mt-6 grid gap-5 md:grid-cols-2">
+          <li class="md:col-span-2">
+            <article class="noticia border-t-bombo lg:min-h-[26rem] motion-safe:hover:translate-y-0">
+              <img src="/img/firefly-wedding-anime.webp" alt="Imagen promocional de Firefly Wedding" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/85 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3">
+                  <span class="grid size-14 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-3xl text-tinta"><span class="sr-only">Puesto </span>1</span>
+                  <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-white px-3 py-0.5 text-sm font-bold text-tinta"><span aria-hidden="true">=</span>Se mantiene</span>
+                </p>
+                <h3 class="mt-3 lg:text-3xl">Firefly Wedding</h3>
+                <p class="mt-1 flex flex-wrap items-baseline gap-x-3">
+                  <span class="font-titulos text-5xl text-sol">11,57&nbsp;%</span>
+                  <span class="text-sm">de los votos de la semana (+1,88 puntos respecto a la semana 10)</span>
+                </p>
+                <p class="mt-3 max-w-3xl lg:text-lg">Tercera victoria de la temporada y primera vez que gana dos semanas seguidas. Termina 2,45 puntos por delante de la segunda.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="noticia border-t-sol motion-safe:hover:translate-y-0">
+              <img src="/img/blue-box-temporada-2-anime.webp" alt="Imagen promocional de Blue Box Season 2" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/85 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3">
+                  <span class="grid size-14 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-3xl text-tinta"><span class="sr-only">Puesto </span>2</span>
+                  <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-green-300 px-3 py-0.5 text-sm font-bold text-tinta"><span aria-hidden="true">▲</span>Sube 2 puestos</span>
+                </p>
+                <h3 class="mt-3">Blue Box Season 2</h3>
+                <p class="mt-1 flex flex-wrap items-baseline gap-x-3">
+                  <span class="font-titulos text-5xl text-sol">9,12&nbsp;%</span>
+                  <span class="text-sm">de los votos de la semana (+2,53 puntos respecto a la semana 10)</span>
+                </p>
+                <p class="mt-3">Sube del cuarto al segundo puesto, la mayor subida del podio.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="noticia border-t-cielo motion-safe:hover:translate-y-0">
+              <img src="/img/even-the-student-council-has-its-holes-anime.webp" alt="Imagen promocional de Even the Student Council Has Its Holes!" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/85 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <p class="flex flex-wrap items-center gap-3">
+                  <span class="grid size-14 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-3xl text-tinta"><span class="sr-only">Puesto </span>3</span>
+                  <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-white px-3 py-0.5 text-sm font-bold text-tinta"><span aria-hidden="true">=</span>Se mantiene</span>
+                </p>
+                <h3 class="mt-3">Even the Student Council Has Its Holes!</h3>
+                <p class="mt-1 flex flex-wrap items-baseline gap-x-3">
+                  <span class="font-titulos text-5xl text-sol">7,11&nbsp;%</span>
+                  <span class="text-sm">de los votos de la semana (−1,94 puntos respecto a la semana 10)</span>
+                </p>
+                <p class="mt-3">Se mantiene en el tercer puesto y empata con Firefly Wedding como la serie con más victorias semanales este otoño: tres cada una.</p>
+              </div>
+            </article>
+          </li>
+        </ol>
+
+        <ol class="mt-5 space-y-3">
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>4</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">The Apothecary Diaries Season 3</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 54.8%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">6,34&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-green-300 px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▲</span>Sube 1 puesto</span>
+          </li>
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>5</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">I’m a Witch Who’s Crush Requested a Love Potion</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 39.2%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">4,54&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-green-300 px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▲</span>Sube 5 puestos</span>
+          </li>
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>6</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">Black Clover Season 2</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 30.9%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">3,57&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-green-300 px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▲</span>Sube 1 puesto</span>
+          </li>
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>7</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">Magical Girl Raising Project restart</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 22.7%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">2,63&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-green-300 px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▲</span>Sube 2 puestos</span>
+          </li>
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>8</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">The Ramparts of Ice Season 2</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 22.0%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">2,54&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-red-300 px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▼</span>Baja 2 puestos</span>
+          </li>
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>9</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">Ranma ½ (2024) Season 3</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 17.9%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">2,07&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-red-300 px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▼</span>Baja 1 puesto</span>
+          </li>
+          <li class="vineta flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:gap-4">
+            <span class="grid size-11 shrink-0 place-items-center rounded-full border-2 border-tinta bg-sol font-titulos text-lg"><span class="sr-only">Puesto </span>10</span>
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">Reincarnated as a Sword Season 2</p>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="h-3 flex-1 rounded-full border-2 border-tinta bg-papel" aria-hidden="true"><div class="h-full rounded-full bg-bombo" style="width: 15.0%"></div></div>
+                <span class="w-16 shrink-0 text-right font-bold">1,74&nbsp;%</span>
+              </div>
+            </div>
+            <span class="inline-flex w-fit items-center gap-1.5 rounded-full border-2 border-tinta bg-sol px-3 py-0.5 text-sm font-bold text-tinta sm:w-44 sm:justify-center"><span aria-hidden="true">▲</span>Vuelve al top 10</span>
+          </li>
+        </ol>
+
+        <div class="mt-10 grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_16rem]">
+          <div>
+            <h3>Cómo leer el ranking</h3>
+            <p class="mt-2 max-w-prose">
+              Son votos de la comunidad de aficionados de esa web, no una medida de audiencia mundial, y solo cuentan
+              los animes que se emiten esta temporada. El porcentaje es la parte de los votos de la semana que recibió
+              cada anime, y los movimientos se calculan comparando con el puesto que tenía en la semana 10.
+            </p>
+            <h3 class="mt-6">Lo más destacado de la semana</h3>
+            <ul class="mt-2 max-w-prose list-disc space-y-2 pl-5">
+              <li>I’m a Witch Who’s Crush Requested a Love Potion sube del décimo al quinto puesto, el mayor salto del top 10.</li>
+              <li>Reincarnated as a Sword Season 2 vuelve al top 10, en el décimo puesto, tras quedar undécima la semana anterior.</li>
+              <li>STEEL BALL RUN JoJo’s Bizarre Adventure, segunda en la semana 10, no aparece esta semana en la lista de Anime Corner.</li>
+            </ul>
+            <p class="mt-4 max-w-prose">
+              Una de las series del ranking ya está en nuestra selección: la tercera temporada de The Apothecary Diaries,
+              en el <a href="/anime/misterio/" class="enlace">anime de misterio</a>.
+            </p>
           </div>
 
           <figure class="vineta p-3">
-            <img
-              src="/img/top-10-anime-semana-10-otono-2026.webp"
-              alt="Infografía de Anime Corner con el top 10 de anime de la semana del 4 al 11 de diciembre de 2026, liderado por Firefly Wedding (9,69 %)"
-              width="800"
-              height="1200"
-              class="h-auto w-full rounded-lg"
-            >
+            <a href="/img/top-10-anime-semana-11-otono-2026.webp" data-abrir-infografia class="block overflow-hidden rounded-lg border-2 border-tinta" aria-hidden="true" tabindex="-1">
+              <img src="/img/top-10-anime-semana-11-otono-2026.webp" alt="" width="800" height="1200" loading="lazy" class="h-56 w-full object-cover object-top">
+            </a>
             <figcaption class="mt-3 text-sm">
-              Infografía del ranking de la semana 10. Imagen:
-              <a href="https://animecorner.me/fall-2026-anime-rankings-week-10/" class="enlace">Anime Corner</a>.
+              Infografía del ranking de la semana 11.
+              <a href="/img/top-10-anime-semana-11-otono-2026.webp" data-abrir-infografia class="enlace">Ver la infografía completa</a>.
             </figcaption>
           </figure>
         </div>
-
-        <p class="mt-6 max-w-prose">
-          Dos de estos títulos tienen relación con nuestra selección: la tercera temporada de The Apothecary Diaries,
-          que está en nuestro <a href="/anime/misterio/" class="enlace">anime de misterio</a>, y STEEL BALL RUN, que
-          forma parte de JoJo's Bizarre Adventure, en nuestro <a href="/anime/accion/" class="enlace">anime de acción</a>.
-        </p>
       </section>
 
       <section class="mt-12">
@@ -189,28 +275,28 @@
           <a href="/anime/" class="enlace">todo el anime por géneros</a> para encontrar algo que te guste.
         </p>
         <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <li class="vineta">
-            <h3><a href="/anime/accion/" class="enlace">Anime de acción</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/accion/" class="enlace-tarjeta">Anime de acción</a></h3>
             <p class="mt-2">Revisa la selección de acción y elige tu próxima serie.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/fantasia/" class="enlace">Anime de fantasía</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/fantasia/" class="enlace-tarjeta">Anime de fantasía</a></h3>
             <p class="mt-2">Mundos mágicos y criaturas: mira qué títulos tenemos.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/romance/" class="enlace">Anime de romance</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/romance/" class="enlace-tarjeta">Anime de romance</a></h3>
             <p class="mt-2">Historias de amor para ver y comentar.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/misterio/" class="enlace">Anime de misterio</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/misterio/" class="enlace-tarjeta">Anime de misterio</a></h3>
             <p class="mt-2">Enigmas y giros inesperados en nuestra selección.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/comedia/" class="enlace">Anime de comedia</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/comedia/" class="enlace-tarjeta">Anime de comedia</a></h3>
             <p class="mt-2">Series para reír, por si buscas algo ligero.</p>
           </li>
-          <li class="vineta">
-            <h3><a href="/anime/deportes/" class="enlace">Anime de deportes</a></h3>
+          <li class="vineta group relative motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
+            <h3><a href="/anime/deportes/" class="enlace-tarjeta">Anime de deportes</a></h3>
             <p class="mt-2">Retos y partidos: consulta los títulos deportivos.</p>
           </li>
         </ul>
@@ -222,16 +308,44 @@
           Si quieres seguir al día lo que pasa en el anime, mira también estas secciones.
         </p>
         <ul class="mt-6 grid gap-5 sm:grid-cols-2">
-          <li class="vineta">
-            <h3><a href="/noticias/" class="enlace">Estrenos y novedades de anime</a></h3>
-            <p class="mt-2">Nuestra selección de animes y las noticias del anime en un mismo sitio.</p>
+          <li>
+            <article class="noticia group min-h-80 border-t-bombo">
+              <img src="/img/noticias-portada-estrenos.webp" alt="" width="1600" height="700" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <h3>Estrenos y novedades de anime</h3>
+                <p class="mt-2">Los estrenos de invierno 2027 y nuestra selección de animes.</p>
+                <p class="mt-4"><a href="/noticias/" class="enlace-tarjeta">Ver los estrenos y novedades</a></p>
+              </div>
+            </article>
           </li>
-          <li class="vineta">
-            <h3><a href="/noticias/daily-update/" class="enlace">Daily update de anime</a></h3>
-            <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+          <li>
+            <article class="noticia group min-h-80 border-t-cielo">
+              <img src="/img/noticias-daily-update-portada.webp" alt="" width="1200" height="675" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+              <div class="absolute inset-0 -z-10 bg-linear-to-t from-tinta via-tinta/80 to-tinta/10" aria-hidden="true"></div>
+              <div class="p-5 lg:p-6">
+                <h3>Daily update de anime</h3>
+                <p class="mt-2">Las novedades y actualizaciones del anime, en un solo sitio.</p>
+                <p class="mt-4"><a href="/noticias/daily-update/" class="enlace-tarjeta">Leer el daily update</a></p>
+              </div>
+            </article>
           </li>
         </ul>
       </section>
+
+      <!-- Ventana emergente con la infografía (la abre src/infografia.js; sin JavaScript no se muestra) -->
+      <dialog id="infografia" aria-labelledby="infografia-titulo" class="m-auto max-h-[92vh] w-[min(92vw,30rem)] rounded-xl border-2 border-tinta bg-white p-0 shadow-panel backdrop:bg-tinta/80">
+        <div class="flex items-center justify-between gap-3 border-b-2 border-tinta p-3">
+          <h3 id="infografia-titulo" class="text-base">Infografía de la semana 11</h3>
+          <button type="button" class="boton cursor-pointer px-3 py-1 text-sm" data-cerrar-infografia>Cerrar</button>
+        </div>
+        <div class="max-h-[76vh] overflow-y-auto p-3">
+          <img src="/img/top-10-anime-semana-11-otono-2026.webp" alt="Infografía de Anime Corner con el top 10 de anime de la semana 11 de otoño 2026, liderado por Firefly Wedding (11,57 %)" width="800" height="1200" loading="lazy" class="h-auto w-full rounded-lg">
+          <p class="mt-3 text-sm">
+            Imagen: <a href="https://animecorner.me/fall-2026-anime-rankings-week-11/" class="enlace">Anime Corner</a>.
+          </p>
+        </div>
+      </dialog>
     </main>
 
     <footer class="pie">
