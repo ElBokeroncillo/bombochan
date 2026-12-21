@@ -4,7 +4,7 @@ Web de información sobre anime en español: géneros, estrenos, noticias, tende
 
 **Nicho:** anime. La web ofrece información sobre series de anime organizadas por género, noticias y tendencias del sector, y una tienda con enlaces de merchandising (figuras, pósters y ropa). Público objetivo: aficionados al anime, principalmente de 15 a 35 años, que leen en castellano.
 
-**Dominio previsto:** https://bombochan.es.vercel.app (es el dominio que se usa en las URLs del `sitemap.xml`).
+**Dominio previsto:** https://bombochan.vercel.app/ (es el dominio que se usa en las URLs del `sitemap.xml`).
 
 **Integrantes:** Jorge, Noelia e Ivan.
 
